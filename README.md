@@ -1,0 +1,152 @@
+<p align="center">
+  <img src="assets/logo.png" width="128" alt="Neon VI logo">
+</p>
+
+<h1 align="center">Neon VI</h1>
+
+<p align="center">
+  A launcher and compatibility layer that runs an Xbox Series title natively on Windows,<br>
+  from game files you supply.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Blazzer10200/neon-vi/releases/latest/download/NeonVI-win-Setup.exe"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Blazzer10200/neon-vi/releases">All releases</a>
+  &nbsp;·&nbsp;
+  <a href="CHANGELOG.md">What's new</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Blazzer10200/neon-vi/issues/new/choose">Report a bug</a>
+</p>
+
+> [!IMPORTANT]
+> Neon VI contains no game files, code or assets. You need your own copy of the game.
+> Neon VI is not affiliated with or endorsed by the game's developer or publisher.
+
+## Contents
+
+- [Highlights](#highlights)
+- [Requirements](#requirements)
+- [Install](#install)
+- [First start](#first-start)
+- [Updates](#updates)
+- [Settings](#settings)
+- [Keys](#keys)
+- [Troubleshooting](#troubleshooting)
+- [Reporting a bug](#reporting-a-bug)
+- [Where your files are](#where-your-files-are)
+- [Source, license and credits](#source-license-and-credits)
+
+## Highlights
+
+- **One window to start from.** Choose your game folder once, then press Play. The launcher checks
+  the folder, shows the shader build's progress, and follows the game's log while it runs.
+- **Updates inside the launcher.** A new release appears on the Play page with its notes and its
+  size, downloads in the background, and installs on a restart.
+- **Picture settings in one place.** Resolution, DLSS or FSR upscaling, frame generation and more,
+  without editing a file.
+- **Two console profiles.** Series S for graphics cards with 8 to 12 GB, Series X for 16 GB and more.
+- **Controller play.** Xbox and PlayStation controllers work out of the box.
+- **Bug reports made easy.** One button packs the logs a report needs into a zip.
+
+## Requirements
+
+| | |
+| --- | --- |
+| **System** | Windows, 64-bit |
+| **Graphics card** | DirectX 12 Ultimate: hardware ray tracing and Shader Model 6.6. GTX 10-series and GTX 16-series cards are not supported. |
+| **Game** | Your own unpacked game folder: `game_scarlett_master.exe` beside its `.rpf` archives, with `data\ttdb\graphics\ttdb_graphics.ttpf` present. Tested with game version 1.0.2.1. |
+| **Controller** | Xbox or PlayStation. Keyboard and mouse do not control the game. |
+
+## Install
+
+1. Download [`NeonVI-win-Setup.exe`](https://github.com/Blazzer10200/neon-vi/releases/latest/download/NeonVI-win-Setup.exe)
+   and run it.
+2. The installer is not code-signed, so Windows SmartScreen asks once. Choose **More info**, then
+   **Run anyway**.
+3. Neon VI Launcher opens when the installer has finished.
+
+Prefer no installer? [`NeonVI-win-Portable.zip`](https://github.com/Blazzer10200/neon-vi/releases/latest/download/NeonVI-win-Portable.zip)
+is the same program as a folder: unzip it anywhere and start `Neon VI Launcher.exe`.
+
+## First start
+
+The launcher walks you through three steps:
+
+1. **Find your game folder.** Choose the folder that holds `game_scarlett_master.exe`.
+2. **Check your graphics card.** On an NVIDIA card, choose **Apply fix** (Windows asks for
+   administrator rights). On a PC with two graphics chips, choose **Open graphics settings** and
+   set Neon VI to **High performance**.
+3. **Pick a console profile.** Series S for 8 to 12 GB cards, Series X for 16 GB and more.
+
+Then press **Play**. The first start builds shaders, which takes 10 to 15 minutes. The controller
+is held until the build is done, so leave the game at its menu until the launcher says it has
+finished. Later starts skip the build; it runs again after an update or a new graphics driver.
+
+## Updates
+
+The launcher looks for a new release by itself and shows it on the Play page. **Download** fetches
+it in the background, and **Restart now** installs it.
+
+- An update is never installed while the game is running.
+- Your settings, saves, shader cache and logs are kept.
+
+## Settings
+
+| Tab | What it holds |
+| --- | --- |
+| **Picture** | Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
+| **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget, shader warm-up and DualSense triggers. |
+
+## Keys
+
+The game itself is played with the controller. These keys belong to Neon VI:
+
+| Key | What it does |
+| --- | --- |
+| `F10` | Opens the Neon VI menu in the game. |
+| `F9` | Shows the performance overlay. |
+
+## Troubleshooting
+
+The launcher's error screen shows the exit code.
+
+| What you see | Cause and fix |
+| --- | --- |
+| Exit code `-2005270523`, after the loading screen | The graphics card stopped answering. On NVIDIA, apply the graphics card fix from setup. On an 8 to 12 GB card, choose the Series S profile and set the texture memory budget to 2500 MB in Settings. |
+| Exit code `-1073740791` | The wrong graphics chip is in use, or the card ran out of memory. Set Neon VI to **High performance** in the Windows graphics settings, choose the Series S profile, and set the texture memory budget to 2000 MB. |
+| Exit code `-2147483645`, after the title screen | A game file is missing. Check that `data\ttdb\graphics\ttdb_graphics.ttpf` (34,411,776 bytes) exists in your game folder. |
+| Exit code `-2147483645`, right at the start | The resolution is not one the game accepts. Choose 2560x1440, 1920x1080, 1664x936 or 1280x720 in Settings. |
+| The controller does nothing at the start | Wait for the shader build to finish. If it still does nothing, close Steam and DS4Windows so they do not take the controller. |
+
+Something else? See [Reporting a bug](#reporting-a-bug).
+
+## Reporting a bug
+
+1. In the launcher, open **Logs and help** and choose **Export logs**.
+2. [Open an issue](https://github.com/Blazzer10200/neon-vi/issues/new/choose) and attach the zip.
+3. Say what you did, what you saw, and the exit code if there was one.
+
+## Where your files are
+
+Setup installs Neon VI for your Windows user. **Logs and help**, then **Open logs folder**, takes
+you to the `logs` folder inside the install folder. Next to it:
+
+| Folder or file | What it is |
+| --- | --- |
+| `current\` | The program. Every update replaces it. |
+| `data\` | Your picture settings and saves. |
+| `cache\` | The built shaders. Deleting it makes the next start build them again. |
+| `logs\` | The log of the last start. |
+| `options.ini`, `game-dir.txt` | The launcher's options and the path of your game folder. |
+
+## Source, license and credits
+
+The Neon VI layer (`bin\neonvi.exe`) is free software under **GPL-3.0-or-later**. Every release
+carries the exact source it was built from, as `NeonVI-<version>-layer-source.zip`.
+
+The layer is a modified version of [larp](https://github.com/larpcity/larp) by gamingwithhomie and
+contributors. larp builds on [VIctory](https://github.com/Marvisak/VIctory) by Marvisak and
+contributors, and on [Darner](https://github.com/tyr0nsur/Darner) and its contributors.
+
+[NOTICE.md](NOTICE.md) lists everything a release contains, with its owner and license.

@@ -1,0 +1,40 @@
+name: Bug report
+description: The launcher or the game did something wrong
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Neon VI version
+      description: Shown on the launcher's About page.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Graphics card and driver version
+      placeholder: RTX 4070, driver 591.44
+    validations:
+      required: true
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Console profile
+      options: [Series S, Series X]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and the exit code if the launcher showed one.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Press Export logs on the launcher's log page and drag the zip in here.
+    validations:
+      required: true
