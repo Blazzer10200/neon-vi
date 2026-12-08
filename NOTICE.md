@@ -1,0 +1,16 @@
+# What a Neon VI release contains
+
+No release contains game files, code or assets.
+
+| Part | Files | Owner | License |
+| --- | --- | --- | --- |
+| Neon VI Launcher | `NeonVILauncher.exe` | Neon VI | Free to use. Source not published. |
+| Neon VI layer | `bin\neonvi.exe`, `bin\shader-replace\` | Neon VI, and the larp, VIctory and Darner contributors | GPL-3.0-or-later. The source is `NeonVI-<version>-layer-source.zip` on the same release. |
+| NVIDIA DLSS | `bin\dlss\nvngx_dlss.dll`, `bin\dlss\nvngx_dlssg.dll` | NVIDIA Corporation | NVIDIA DLSS SDK license. |
+| AMD FidelityFX | `bin\fsr\amd_fidelityfx_*.dll` | Advanced Micro Devices, Inc. | MIT. |
+| DirectX 12 Agility SDK | `bin\D3D12\D3D12Core.dll`, `bin\D3D12\d3d12SDKLayers.dll` | Microsoft Corporation | Microsoft DirectX 12 Agility SDK license. |
+| SDL 3 | `bin\SDL3.dll` | Sam Lantinga and the SDL contributors | zlib. |
+| Velopack | `Update.exe` and the installer | The Velopack contributors | MIT. |
+
+The layer's own credits, and the links to the projects it builds on, are in the `README.md` inside
+the layer source zip.
