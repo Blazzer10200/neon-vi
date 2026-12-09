@@ -2,6 +2,14 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 0.1.8
+
+- Vehicles and other objects no longer flash black or turn odd colours on NVIDIA cards. The fix comes from the larp project's latest code: on NVIDIA, some shaders were handed an earlier object's data. Seen fixed in a short test on an RTX 4070 Ti SUPER.
+- More from larp's latest code: the tiled shadow shaders are now translated exactly on NVIDIA and Intel cards, DLSS frame generation switches itself off cleanly when the driver refuses it, and several crash guards were added. The first shader build no longer compiles the same shader twice.
+- **This update rebuilds your shader cache.** The first start after it shows the "Compiling pipelines" build again and holds the controller until it is done: about 18 minutes on an i7-13700K. If you close the game during it, the next start carries on where it stopped. Later starts are as fast as before.
+- From this version on, a shader fix rebuilds only the shaders it changes, not the whole cache.
+- Not tested yet: more than a few minutes of play on this version, and any card other than the RTX 4070 Ti SUPER.
+
 ## 0.1.7
 
 - A housekeeping release. One internal option that measurements showed does nothing (`NEONVI_PRESENT_WAIT_MS`) is removed. Nothing changes in how the game runs or looks.
