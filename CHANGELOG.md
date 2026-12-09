@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 0.1.4
+
+- Changing the upscaler in the F10 menu no longer leaves the game slow for ten seconds: it now costs one long frame.
+- The game window is named "Neon VI" and keeps that name, so OBS and other capture programs find it again at every start.
+- A change aimed at OBS Game Capture showing a black picture when frame generation is off. It is not confirmed on an affected PC yet. If Game Capture stays black, run OBS as administrator, or use Window Capture with the method "Windows 10 (1903 and up)".
+- The launcher no longer writes defaults over a settings file it could not read: it says which file could not be read.
+- A graphics card without DirectX ray tracing gets a plain message instead of an unknown error (exit code 78).
+- The game's log names the release it was built as, which makes bug reports easier to place.
+- Your shader cache is kept: this update does not rebuild it.
+
 ## 0.1.3
 
 - Streamer mode, for streaming and recording: one switch that hides your Windows user name and game folder, keeps the performance overlay and the start-up tips off the picture, and holds the game at a steady 30 frames (60 on screen with frame generation 2x). Each of the three parts has its own switch.

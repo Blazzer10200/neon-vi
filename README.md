@@ -57,6 +57,7 @@
 | --- | --- |
 | **System** | Windows, 64-bit |
 | **Graphics card** | DirectX 12 Ultimate: hardware ray tracing and Shader Model 6.6. GTX 10-series and GTX 16-series cards are not supported. |
+| **Memory** | Tested on a PC with 32 GB, where the game holds about 24 GB while playing. With little memory free the game stutters badly; restarting the PC or closing other programs before playing helps. 16 GB has not been tested. |
 | **Game** | Your own unpacked game folder: `game_scarlett_master.exe` beside its `.rpf` archives, with `data\ttdb\graphics\ttdb_graphics.ttpf` present. Tested with game version 1.0.2.1. |
 | **Controller** | Xbox or PlayStation. Keyboard and mouse do not control the game. |
 
@@ -91,7 +92,8 @@ The first start builds shaders, about 20 minutes in two parts:
 - About 10 more minutes on the loading screen when you start the game for the first time. The bar
   at the top of the picture shows the progress.
 
-Later starts skip the build; it runs again after an update or a new graphics driver.
+Later starts skip the build. It runs again after a new graphics driver, and after an update only
+when the release notes say so.
 
 ## Updates
 
@@ -121,6 +123,7 @@ The game itself is played with the controller. These keys belong to Neon VI:
 | --- | --- |
 | `F10` | Opens the Neon VI menu in the game. |
 | `F9` | Shows the performance overlay. |
+| `Alt+Enter` | Switches between borderless and windowed. |
 
 ## Troubleshooting
 
@@ -128,6 +131,7 @@ The launcher's error screen shows the exit code.
 
 | What you see | Cause and fix |
 | --- | --- |
+| Exit code `78`, right at the start | The graphics card has no DirectX ray tracing. Neon VI cannot run on it. |
 | Exit code `-2005270523`, after the loading screen | The graphics card stopped answering. On NVIDIA, apply the graphics card fix from setup. On an 8 to 12 GB card, choose the Series S profile and set the texture memory budget to 2500 MB in Settings. |
 | Exit code `-1073740791` | The wrong graphics chip is in use, or the card ran out of memory. Set Neon VI to **High performance** in the Windows graphics settings, choose the Series S profile, and set the texture memory budget to 2000 MB. |
 | Exit code `-2147483645`, after the title screen | A game file is missing. Check that `data\ttdb\graphics\ttdb_graphics.ttpf` (34,411,776 bytes) exists in your game folder. |
@@ -138,13 +142,13 @@ Something else? See [Reporting a bug](#reporting-a-bug).
 
 ## Reporting a bug
 
-1. In the launcher, open **Logs and help** and choose **Export logs**.
+1. In the launcher, open **Logs** and choose **Export logs**.
 2. [Open an issue](https://github.com/Blazzer10200/neon-vi/issues/new/choose) and attach the zip.
 3. Say what you did, what you saw, and the exit code if there was one.
 
 ## Where your files are
 
-Setup installs Neon VI for your Windows user. **Logs and help**, then **Open logs folder**, takes
+Setup installs Neon VI for your Windows user. **Logs**, then **Open logs folder**, takes
 you to the `logs` folder inside the install folder. Next to it:
 
 | Folder or file | What it is |
