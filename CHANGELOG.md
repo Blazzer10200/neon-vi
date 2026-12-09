@@ -2,6 +2,11 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 0.1.5
+
+- Streamer mode: the "Compiling pipelines" box at the top of the picture now stays off too while the clean picture is on. It comes back when you turn that part off.
+- Your shader cache is kept: this update does not rebuild it.
+
 ## 0.1.4
 
 - Changing the upscaler in the F10 menu no longer leaves the game slow for ten seconds: it now costs one long frame.
