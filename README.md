@@ -47,6 +47,8 @@
   without editing a file.
 - **Two console profiles.** Series S for graphics cards with 8 to 12 GB, Series X for 16 GB and more.
 - **Controller play.** Xbox and PlayStation controllers work out of the box.
+- **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
+  picture and holds a steady frame rate for a stream or a recording.
 - **Bug reports made easy.** One button packs the logs a report needs into a zip.
 
 ## Requirements
@@ -105,6 +107,7 @@ it in the background, and **Restart now** installs it.
 | --- | --- |
 | **Picture** | Four presets (Quality, Balanced, Smooth, Performance) with the one recommended for your PC marked. Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
 | **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget, shader warm-up and DualSense triggers. |
+| **Streamer** | Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x). In the game the same switches are on `F10`, Start options. While the clean picture is on, `F9` shows nothing. |
 | **Shaders** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. |
 
 To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
