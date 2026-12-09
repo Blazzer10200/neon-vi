@@ -2,6 +2,11 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 0.1.6
+
+- A little less processor work in every frame on Intel processors: a memory-clearing step of the game used an instruction only AMD processors have, and Neon VI had to step in about 1,600 times a frame to stand in for it. That step now runs as ordinary code. Measured on one PC: about 0.4 ms a frame at the lowest DLSS setting, and nothing you can see where the graphics card is the limit. AMD processors are left exactly as they were.
+- Your shader cache is kept: this update does not rebuild it.
+
 ## 0.1.5
 
 - Streamer mode: the "Compiling pipelines" box at the top of the picture now stays off too while the clean picture is on. It comes back when you turn that part off.
