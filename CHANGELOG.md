@@ -2,6 +2,15 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 0.1.3
+
+- Streamer mode, for streaming and recording: one switch that hides your Windows user name and game folder, keeps the performance overlay and the start-up tips off the picture, and holds the game at a steady 30 frames (60 on screen with frame generation 2x). Each of the three parts has its own switch.
+- Turn it on in Settings, Streamer before a start, or in the game with F10, Start options. The Play page shows when it is on.
+- Taken from upstream LarpCity v1.3.0: a fix for the game closing after long play, frame generation gets the game's camera again, and game archives are read with one file handle per worker.
+- Changes to how streamed game data is copied to the graphics card, aimed at stutter while driving. Their effect is not proven by measurement yet.
+- The game's log now starts with the build, your system and your graphics card, which makes bug reports easier to read.
+- Your shader cache is kept: this update does not rebuild it.
+
 ## 0.1.2
 
 - A first start picks picture settings for your screen and graphics card instead of the game's own 1080p at 30 fps.
