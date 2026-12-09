@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 0.1.2
+
+- A first start picks picture settings for your screen and graphics card instead of the game's own 1080p at 30 fps.
+- Settings, Picture has four presets: Quality, Balanced, Smooth and Performance, with the one recommended for your PC marked.
+- The controller no longer keeps vibrating while the game builds shaders on its first loading screen.
+- A few more frames and much more even ones: the frame pacer is the newer one (measured on an RTX 4070 Ti SUPER at 1440p with frame generation 2x: 34.6 real fps where 0.1.1 gave 31.8 in the same scene), and with frame generation the two pictures of a frame come evenly spaced.
+- Entering the world stalls for a shorter moment.
+- The Play screen says that a first start builds the shaders in two parts.
+- The shader cache cleans up after itself: files left behind by older versions and older graphics drivers are removed after two weeks without use.
+
 ## 0.1.1
 
 - Settings has a Shaders tab: see what the shader cache holds, rebuild the shaders in one run that closes by itself, or reset the cache.
