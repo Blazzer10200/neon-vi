@@ -2,6 +2,11 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 0.1.7
+
+- A housekeeping release. One internal option that measurements showed does nothing (`NEONVI_PRESENT_WAIT_MS`) is removed. Nothing changes in how the game runs or looks.
+- Your shader cache is kept: this update does not rebuild it.
+
 ## 0.1.6
 
 - A little less processor work in every frame on Intel processors: a memory-clearing step of the game used an instruction only AMD processors have, and Neon VI had to step in about 1,600 times a frame to stand in for it. That step now runs as ordinary code. Corrected after release: the first measurement on one PC read about 0.4 ms a frame at the lowest DLSS setting, but a longer measurement on the same PC showed no change in frame time (20.15 ms with it, 20.16 ms without). Expect no visible gain from it. AMD processors are left exactly as they were.
