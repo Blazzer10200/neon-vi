@@ -79,9 +79,17 @@ The launcher walks you through three steps:
    set Neon VI to **High performance**.
 3. **Pick a console profile.** Series S for 8 to 12 GB cards, Series X for 16 GB and more.
 
-Then press **Play**. The first start builds shaders, which takes 10 to 15 minutes. The controller
-is held until the build is done, so leave the game at its menu until the launcher says it has
-finished. Later starts skip the build; it runs again after an update or a new graphics driver.
+Then press **Play**. The launcher sets the picture for your screen and graphics card; you can
+change it under Settings, Picture.
+
+The first start builds shaders, about 20 minutes in two parts:
+
+- About 10 minutes before the menu. The controller is held until this part is done, so leave the
+  game at its menu until the launcher says it has finished.
+- About 10 more minutes on the loading screen when you start the game for the first time. The bar
+  at the top of the picture shows the progress.
+
+Later starts skip the build; it runs again after an update or a new graphics driver.
 
 ## Updates
 
@@ -95,8 +103,12 @@ it in the background, and **Restart now** installs it.
 
 | Tab | What it holds |
 | --- | --- |
-| **Picture** | Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
+| **Picture** | Four presets (Quality, Balanced, Smooth, Performance) with the one recommended for your PC marked. Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
 | **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget, shader warm-up and DualSense triggers. |
+| **Shaders** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. |
+
+To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
+saves, shader cache and logs; your game folder is not touched.
 
 ## Keys
 
@@ -116,7 +128,7 @@ The launcher's error screen shows the exit code.
 | Exit code `-2005270523`, after the loading screen | The graphics card stopped answering. On NVIDIA, apply the graphics card fix from setup. On an 8 to 12 GB card, choose the Series S profile and set the texture memory budget to 2500 MB in Settings. |
 | Exit code `-1073740791` | The wrong graphics chip is in use, or the card ran out of memory. Set Neon VI to **High performance** in the Windows graphics settings, choose the Series S profile, and set the texture memory budget to 2000 MB. |
 | Exit code `-2147483645`, after the title screen | A game file is missing. Check that `data\ttdb\graphics\ttdb_graphics.ttpf` (34,411,776 bytes) exists in your game folder. |
-| Exit code `-2147483645`, right at the start | The resolution is not one the game accepts. Choose 2560x1440, 1920x1080, 1664x936 or 1280x720 in Settings. |
+| Exit code `-2147483645`, right at the start | The resolution is not one the game accepts. Choose one from the list under Settings, Picture. |
 | The controller does nothing at the start | Wait for the shader build to finish. If it still does nothing, close Steam and DS4Windows so they do not take the controller. |
 
 Something else? See [Reporting a bug](#reporting-a-bug).
