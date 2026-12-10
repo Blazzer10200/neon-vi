@@ -2,6 +2,18 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.0.0
+
+- A new look for the whole launcher, the reason this release is 2.0. Every page is split into a calm dark half on the left and its details on the right. Play shows your setup at a glance, and an "S vs X" tab compares the two console profiles: card memory, the eight picture settings Series X raises, and rough frame rates from a test PC.
+- Settings explain themselves: point at a setting and the box on the left says what it does, with an example worked out from your own values.
+- A new Controller tab in Settings shows how to open the Neon VI menu in the game on Xbox, PS5, PS4 and other controllers, and what each button does in it. The DualSense trigger switch moved there.
+- Logs shows how the last session ended, and the cause and fix for known error codes. About lists your card and driver.
+- Play checks Windows for you: the page file, hardware GPU scheduling, and controller remappers that can make buttons act twice.
+- Flat, hard-edged rectangles of sky no longer appear at the bottom of the screen when the camera tilts down, in every DLSS, FSR and scaled mode. The cause was in how the game draws clouds on frames of open sky; Neon VI now corrects it.
+- The helpers that build shaders are no longer slowed by Windows' power saving.
+- Your shader cache is kept. Only the one cloud shader that changed is built again, at the first start.
+- Not tested yet: this update arriving through the launcher's own update in an installed copy, and any card other than the RTX 4070 Ti SUPER.
+
 ## 0.1.8
 
 - Vehicles and other objects no longer flash black or turn odd colours on NVIDIA cards. The fix comes from the larp project's latest code: on NVIDIA, some shaders were handed an earlier object's data. Seen fixed in a short test on an RTX 4070 Ti SUPER.

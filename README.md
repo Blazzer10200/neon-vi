@@ -31,6 +31,7 @@
 - [First start](#first-start)
 - [Updates](#updates)
 - [Settings](#settings)
+- [The Neon VI menu](#the-neon-vi-menu)
 - [Keys](#keys)
 - [Troubleshooting](#troubleshooting)
 - [Reporting a bug](#reporting-a-bug)
@@ -46,7 +47,9 @@
 - **Picture settings in one place.** Resolution, DLSS or FSR upscaling, frame generation and more,
   without editing a file.
 - **Two console profiles.** Series S for graphics cards with 8 to 12 GB, Series X for 16 GB and more.
-- **Controller play.** Xbox and PlayStation controllers work out of the box.
+  The Play page compares the two for your card.
+- **Controller play.** Xbox and PlayStation controllers work out of the box, and two buttons held
+  together open the Neon VI menu over the game.
 - **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
   picture and holds a steady frame rate for a stream or a recording.
 - **Bug reports made easy.** One button packs the logs a report needs into a zip.
@@ -108,12 +111,30 @@ it in the background, and **Restart now** installs it.
 | Tab | What it holds |
 | --- | --- |
 | **Picture** | Four presets (Quality, Balanced, Smooth, Performance) with the one recommended for your PC marked. Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
-| **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget, shader warm-up and DualSense triggers. |
-| **Streamer** | Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x). In the game the same switches are on `F10`, Start options. While the clean picture is on, `F9` shows nothing. |
+| **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. |
+| **Controller** | How to open the Neon VI menu in the game on your controller, what each button does in it, and the DualSense trigger switch. |
+| **Streamer** | Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x). In the game the same switches are in the Neon VI menu, Start options. While the clean picture is on, `F9` shows nothing. |
 | **Shaders** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. |
 
 To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
 saves, shader cache and logs; your game folder is not touched.
+
+## The Neon VI menu
+
+Hold two buttons together to open the Neon VI menu over the game; the same again, or B (○),
+closes it. While it is open the game gets no buttons.
+
+| Controller | Hold together |
+| --- | --- |
+| Xbox | View + Menu |
+| PlayStation 5 | Create + Options |
+| PlayStation 4 | Share + Options |
+| Other controllers | Back + Start |
+
+LB + RB + View works too, and on PlayStation pressing the touchpad counts as Share or Create.
+In the menu: the D-pad or left stick moves, A (✕) changes a setting, LB and RB (L1 and R1)
+switch tabs, X (□) sets a row back to its default, Y (△) the whole tab, and holding LT (L2)
+shows the game behind it. The launcher's Settings, Controller tab, shows the same.
 
 ## Keys
 
@@ -121,7 +142,7 @@ The game itself is played with the controller. These keys belong to Neon VI:
 
 | Key | What it does |
 | --- | --- |
-| `F10` | Opens the Neon VI menu in the game. |
+| `F10` | Opens the same Neon VI menu, for when a keyboard is at hand. |
 | `F9` | Shows the performance overlay. |
 | `Alt+Enter` | Switches between borderless and windowed. |
 
