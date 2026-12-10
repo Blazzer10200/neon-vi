@@ -2,6 +2,13 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.1.1
+
+- The update panel keeps its buttons on screen: long release notes now scroll inside it instead of pushing Restart now below the window.
+- The update panel shows up to 12 lines of notes instead of 6.
+- Your shader cache is kept: this update does not rebuild it.
+- Not tested yet: this update arriving through the launcher in an installed copy.
+
 ## 2.1.0
 
 - A trainer in the Neon VI menu, on its own Trainer tab: story-mode cheats for the player, weapons, vehicle, spawning, teleport, time, weather and world, from ScriptHook VI. It starts locked behind a warning; holding A for two seconds copies your saves to a backup first (the newest five are kept) and unlocks it until the game closes. Rows say in plain words what they do and whether a change stays in your save or cannot be undone, and those that cannot be undone ask for a second press. The Game tab can hide the tab.
