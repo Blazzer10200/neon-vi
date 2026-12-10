@@ -31,7 +31,7 @@
 - [First start](#first-start)
 - [Updates](#updates)
 - [Settings](#settings)
-- [The Neon VI menu](#the-neon-vi-menu)
+- [The Neon VI menu](#the-neon-vi-menu) and its [Trainer](#trainer)
 - [Keys](#keys)
 - [Troubleshooting](#troubleshooting)
 - [Reporting a bug](#reporting-a-bug)
@@ -48,8 +48,10 @@
   without editing a file.
 - **Two console profiles.** Series S for graphics cards with 8 to 12 GB, Series X for 16 GB and more.
   The Play page compares the two for your card.
-- **Controller play.** Xbox and PlayStation controllers work out of the box, and two buttons held
-  together open the Neon VI menu over the game.
+- **Controller play.** Xbox and PlayStation controllers work out of the box, and holding View
+  (Create, Share) for a second opens the Neon VI menu over the game.
+- **A trainer in the menu.** Story-mode cheats in plain words, locked behind a warning until you
+  unlock them, with your saves copied first.
 - **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
   picture and holds a steady frame rate for a stream or a recording.
 - **Bug reports made easy.** One button packs the logs a report needs into a zip.
@@ -113,28 +115,43 @@ it in the background, and **Restart now** installs it.
 | **Picture** | Four presets (Quality, Balanced, Smooth, Performance) with the one recommended for your PC marked. Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
 | **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. |
 | **Controller** | How to open the Neon VI menu in the game on your controller, what each button does in it, and the DualSense trigger switch. |
-| **Streamer** | Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x). In the game the same switches are in the Neon VI menu, Start options. While the clean picture is on, `F9` shows nothing. |
+| **Streamer** | Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x). In the game the same switches are in the Neon VI menu, Game tab. While the clean picture is on, `F9` shows nothing. |
 | **Shaders** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. |
 
 To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
-saves, shader cache and logs; your game folder is not touched.
+saves, shader cache and logs. In your game folder it leaves the `shvi` folder the trainer uses;
+delete that folder by hand if you want it gone.
 
 ## The Neon VI menu
 
-Hold two buttons together to open the Neon VI menu over the game; the same again, or B (○),
-closes it. While it is open the game gets no buttons.
+Hold View (Create on PS5, Share on PS4, Back on other controllers) for one second to open the
+Neon VI menu over the game; a ring fills while you hold. Holding it again, or B (○), closes it.
+A short press still opens the game's map. While the menu is open the game gets no buttons.
+Holding View + Menu (Create + Options, Share + Options, Back + Start) or LB + RB + View works too,
+and on PlayStation pressing the touchpad counts as Share or Create.
 
-| Controller | Hold together |
-| --- | --- |
-| Xbox | View + Menu |
-| PlayStation 5 | Create + Options |
-| PlayStation 4 | Share + Options |
-| Other controllers | Back + Start |
+In the menu: the D-pad or left stick moves, LB and RB (L1 and R1) switch tabs, and A (✕) changes
+a setting. Left and right alone change nothing, so a stray flick of the stick is harmless; to step
+a value with them, hold LT (L2), which also shows the game behind the menu. X (□) sets a row back
+to its default, Y (△) the whole tab. Rows you changed are marked with what they were, and closing
+the menu after a change lists every change first: keep them all, or undo one or all.
 
-LB + RB + View works too, and on PlayStation pressing the touchpad counts as Share or Create.
-In the menu: the D-pad or left stick moves, A (✕) changes a setting, LB and RB (L1 and R1)
-switch tabs, X (□) sets a row back to its default, Y (△) the whole tab, and holding LT (L2)
-shows the game behind it. The launcher's Settings, Controller tab, shows the same.
+The tabs: Picture, More graphics, Performance, Controller, Game, Menu and Trainer. The launcher's
+Settings, Controller tab, shows the buttons too.
+
+### Trainer
+
+The Trainer tab drives the trainer of [ScriptHook VI](https://github.com/modpapi/scripthook-vi)
+in story mode: player, weapons, vehicle, spawning, teleport, time, weather and world. It starts
+locked behind a warning, because what it changes can stay in your saves and some rows can break
+a mission or crash the game. Holding A (✕) for two seconds on the warning copies your saves to
+`data\7952987A\trainer-backups\` (the newest five copies are kept) and unlocks it until the game
+closes. Rows that cannot be undone ask for a second press. Rows marked untested are locked until
+you allow experimental features on the trainer's settings page. The Game tab's **Trainer** row
+hides the tab altogether.
+
+To run it, Neon VI puts a `shvi` folder in your game folder at each start: the trainer plugin, its
+table of the game's functions, and two switches.
 
 ## Keys
 
@@ -188,5 +205,9 @@ carries the exact source it was built from, as `NeonVI-<version>-layer-source.zi
 The layer is a modified version of [larp](https://github.com/larpcity/larp) by gamingwithhomie and
 contributors. larp builds on [VIctory](https://github.com/Marvisak/VIctory) by Marvisak and
 contributors, and on [Darner](https://github.com/tyr0nsur/Darner) and its contributors.
+
+The trainer is [ScriptHook VI](https://github.com/modpapi/scripthook-vi) by its contributors
+(GPL-3.0-or-later), with Neon VI's bridge to the menu. Every release carries the source of the
+ScriptHook VI commit it ships, as `NeonVI-<version>-scripthook-source.zip`.
 
 [NOTICE.md](NOTICE.md) lists everything a release contains, with its owner and license.

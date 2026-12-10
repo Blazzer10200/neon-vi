@@ -2,6 +2,18 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.1.0
+
+- A trainer in the Neon VI menu, on its own Trainer tab: story-mode cheats for the player, weapons, vehicle, spawning, teleport, time, weather and world, from ScriptHook VI. It starts locked behind a warning; holding A for two seconds copies your saves to a backup first (the newest five are kept) and unlocks it until the game closes. Rows say in plain words what they do and whether a change stays in your save or cannot be undone, and those that cannot be undone ask for a second press. The Game tab can hide the tab.
+- New in the trainer: drive to the map waypoint by itself, tyres that never burst, bring the nearest free car, and reveal the map around you. All but the tyres are marked untested and stay locked until you allow experimental features.
+- No more changes by accident: left and right on a row change nothing unless you hold LT, so a stray flick of the stick is harmless. A changes a setting. Rows you changed show what they were, and closing the menu after a change lists every change first, to keep or undo.
+- The menu's tabs are now Picture, More graphics, Performance, Controller, Game, Menu and Trainer.
+- Hold View (Create, Share) for one second to open or close the menu; a ring fills while you hold. A short press still opens the game's map, and the old two-button holds still work. The menu no longer has mouse and keyboard rows.
+- Controller remappers that make a second copy of your controller no longer make buttons act twice: the copy is held at rest. Play shows which controller the last start used.
+- Your shader cache is kept: this update does not rebuild it.
+- To run the trainer, Neon VI now puts a `shvi` folder in your game folder at each start.
+- Not tested yet: the new trainer features in the game, the update arriving through the launcher in an installed copy, and any card other than the RTX 4070 Ti SUPER.
+
 ## 2.0.0
 
 - A new look for the whole launcher, the reason this release is 2.0. Every page is split into a calm dark half on the left and its details on the right. Play shows your setup at a glance, and an "S vs X" tab compares the two console profiles: card memory, the eight picture settings Series X raises, and rough frame rates from a test PC.
