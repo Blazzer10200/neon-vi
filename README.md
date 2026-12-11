@@ -54,7 +54,8 @@
   unlock them, with your saves copied first.
 - **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
   picture and holds a steady frame rate for a stream or a recording.
-- **Bug reports made easy.** One button packs the logs a report needs into a zip.
+- **Bug reports in one click.** Send a report from the launcher or from the in-game menu and get
+  a number to pass on; mark a moment while you play so the report shows exactly when.
 
 ## Requirements
 
@@ -62,7 +63,7 @@
 | --- | --- |
 | **System** | Windows, 64-bit |
 | **Graphics card** | DirectX 12 Ultimate: hardware ray tracing and Shader Model 6.6. GTX 10-series and GTX 16-series cards are not supported. |
-| **Memory** | Tested on a PC with 32 GB, where the game holds about 24 GB while playing. With little memory free the game stutters badly; restarting the PC or closing other programs before playing helps. 16 GB has not been tested. |
+| **Memory** | Tested on a PC with 32 GB, where the game holds about 24 GB while playing. With little memory free the game stutters badly; restarting the PC or closing other programs before playing helps. 16 GB has not been tested. Windows' page file must be large enough: the Play page says when it is not, and its **Set** button fixes it. |
 | **Game** | Your own unpacked game folder: `game_scarlett_master.exe` beside its `.rpf` archives, with `data\ttdb\graphics\ttdb_graphics.ttpf` present. Tested with game version 1.0.2.1. |
 | **Controller** | Xbox or PlayStation. Keyboard and mouse do not control the game. |
 
@@ -136,7 +137,7 @@ a value with them, hold LT (L2), which also shows the game behind the menu. X (â
 to its default, Y (â–³) the whole tab. Rows you changed are marked with what they were, and closing
 the menu after a change lists every change first: keep them all, or undo one or all.
 
-The tabs: Picture, More graphics, Performance, Controller, Game, Menu and Trainer. The launcher's
+The tabs: Picture, More graphics, Performance, Controller, Game, Report, Menu and Trainer. The launcher's
 Settings, Controller tab, shows the buttons too.
 
 ### Trainer
@@ -180,9 +181,20 @@ Something else? See [Reporting a bug](#reporting-a-bug).
 
 ## Reporting a bug
 
-1. In the launcher, open **Logs** and choose **Export logs**.
-2. [Open an issue](https://github.com/Blazzer10200/neon-vi/issues/new/choose) and attach the zip.
-3. Say what you did, what you saw, and the exit code if there was one.
+- **While you play**: hold View and d-pad down for 1.5 seconds (menu closed) the moment something
+  goes wrong; that marks it in the log. To send, open the Neon VI menu's **Report** tab, pick what
+  went wrong and choose **Send**. The launcher must be running.
+- **From the launcher**: **Logs**, then **Send a report**, pick what went wrong and choose **Send**.
+  After a crash the error screen offers the same.
+
+You get a number like `NV-AB12CD`: pass it on with what you did and saw. A report holds the logs of
+your last three starts, your Neon VI settings, and a short summary of your PC (Windows version,
+processor, graphics card and driver, memory and page file, monitors, and whether programs such as
+OBS or Discord were running). Your Windows user name is taken out. It goes only to the Neon VI
+team, and nothing is sent until you choose Send.
+
+Without a connection: **Logs**, then **Export logs** makes the same zip;
+[open an issue](https://github.com/Blazzer10200/neon-vi/issues/new/choose) and attach it.
 
 ## Where your files are
 
@@ -194,8 +206,9 @@ you to the `logs` folder inside the install folder. Next to it:
 | `current\` | The program. Every update replaces it. |
 | `data\` | Your picture settings and saves. |
 | `cache\` | The built shaders. Deleting it makes the next start build them again. |
-| `logs\` | The log of the last start. |
+| `logs\` | The logs of the last three starts, `health.csv` of the last start, and reports you made. |
 | `options.ini`, `game-dir.txt` | The launcher's options and the path of your game folder. |
+| `report-id.txt` | A random number that ties your reports together. |
 
 ## Source, license and credits
 
