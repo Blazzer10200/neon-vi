@@ -2,6 +2,13 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.1.2
+
+- Cards with less than 10 GB (8 GB cards such as the RTX 5060): textures go into smaller blocks of card memory, so far less of it sits reserved and empty. This is aimed at the heavy frame drops once the card's memory is full, as in the robbery mission.
+- When the card's memory runs over its limit, the log now says where it went, so a report shows the cause.
+- The launcher can switch between the stable and an experimental layer build (the line under PLAY); none is published yet.
+- Your shader cache is kept: this update does not rebuild it.
+
 ## 2.1.1
 
 - The update panel keeps its buttons on screen: long release notes now scroll inside it instead of pushing Restart now below the window.
