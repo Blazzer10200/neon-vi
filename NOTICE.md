@@ -13,6 +13,7 @@ No release contains game files, code or assets.
 | GTA VI NativeDB | `shvi\game\natives\1794606036.json` | GTA VI NativeDB from [ScriptHook VI](https://github.com/modpapi/scripthook-vi) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Unchanged. |
 | SDL 3 | `bin\SDL3.dll` | Sam Lantinga and the SDL contributors | zlib. |
 | Velopack | `Update.exe` and the installer | The Velopack contributors | MIT. |
+| Open-source Rust libraries | built into `NeonVILauncher.exe` and `bin\neonvi.exe` | Their authors | MIT, Apache-2.0, BSD, ISC, Zlib, MPL-2.0, Unicode-3.0 and others: each library with its licence is in `THIRD-PARTY-LICENSES.txt` beside the launcher. The MPL-2.0 ones (`cssparser`, `selectors`, `dtoa-short`, `option-ext`) are unchanged; their source is on crates.io. |
 
 The layer's own credits, and the links to the projects it builds on, are in the `README.md` inside
 the layer source zip.

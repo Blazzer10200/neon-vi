@@ -2,6 +2,18 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.2.0
+
+- Send a problem report in one click: the launcher's Logs page (Send a report) or the new Report tab in the game's F10 menu. Pick what went wrong and press Send; your logs, settings and a short PC summary reach the Neon VI team and you get a number like NV-AB12CD to pass on. Nothing is sent unless you press Send.
+- Mark a moment while you play: hold View and d-pad down for 1.5 seconds with the menu closed. The log notes it, so the team finds exactly what you saw. The game sees neither button.
+- The log now notes the game's health every 10 seconds (frame rate, card memory, streaming, Windows memory), and the launcher keeps the logs of your last three starts.
+- Windows page file too small for the game? Play's Windows row says so and its Set button sets the size the game needs (Windows asks for administrator rights; it takes effect after a restart of Windows).
+- Intel processors: the game no longer trips over AMD-only wait instructions thousands of times a second, which frees processor time.
+- NVIDIA cards: fixes dark 16x16 squares on sunlit ground with soft shadows on.
+- The newest larp fixes: water and fog work bounded, the memory guard counts a growing page file, the frame cap holds after a live settings change, a DualSense trigger fix, cinematic bars on ultrawide screens. The shader build waits when Windows runs low on memory instead of running out.
+- The first start after this update remakes a small part of your shader cache once (about 160 pipelines on our test PC); the rest is kept.
+- Not tested yet: the Report tab, the marks and the health notes inside the game; the Set button changing a real PC's page file; any 8 GB card; this update arriving through the launcher.
+
 ## 2.1.2
 
 - Cards with less than 10 GB (8 GB cards such as the RTX 5060): textures go into smaller blocks of card memory, so far less of it sits reserved and empty. This is aimed at the heavy frame drops once the card's memory is full, as in the robbery mission.
