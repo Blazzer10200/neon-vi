@@ -6,8 +6,8 @@ body:
     id: version
     attributes:
       label: Neon VI version
-      description: Shown on the launcher's About page.
-      placeholder: 0.1.0
+      description: Shown in the launcher's Versions & updates menu, at the top right.
+      placeholder: 2.4.0
     validations:
       required: true
   - type: input
