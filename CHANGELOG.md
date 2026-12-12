@@ -2,6 +2,15 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.3.1
+
+- Smoother streaming while you drive: the game's textures are unpacked 1.7 to 3 times faster on the processor (from larp).
+- Local-light shadows: a fix in the four shaders that smooth them (from larp).
+- Two smaller larp fixes: a faster memory check in the loader and a middle size for the card's scratch memory.
+- The first start after this update remakes a small part of your shader cache once (about 90 pipelines on our test PC, a few seconds); the rest is kept.
+- Tested: a 35-minute session and three test starts on our PC (16 GB NVIDIA card, Series S profile, 1440p, DLSS quality, frame generation 2x, HDR on): no errors, the same frame rate as 2.3.0.
+- Not tested yet: an 8 GB card.
+
 ## 2.3.0
 
 - 8 GB cards (such as the RTX 5060): far fewer blurry textures. The texture pool now grows for a busy scene while the card has room, and textures are packed into fuller blocks of card memory so empty blocks go back. In an 8 GB setup on our test PC, refused texture loads fell from 138 million a minute to under 1 million, the card stayed inside its memory limit, and the frame rate did not drop.
