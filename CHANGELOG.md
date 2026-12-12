@@ -2,6 +2,19 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.4.0
+
+- Smoother play: the layer now sleeps until the graphics card is done instead of checking every millisecond, lets go of the texture lock sooner, and no longer holds processors with two core clusters (such as a Ryzen 9) to one cluster (all from larp).
+- Steadier: more than 40 crash and hang fixes from larp in sound, saves, DirectStorage loading, the crash handler and the graphics layer. A console line that cannot be written no longer ends the game, and card memory growth recovers after a short out-of-memory moment.
+- Textures: volume textures keep their whole mip chain (from larp), and texture compaction now counts every level of a texture.
+- Intel processors: an AMD-only instruction the game uses is replaced by native code the first time it runs, instead of being emulated every time (from larp).
+- Send a report works again for reports whose files named a folder: the report server refused those in 2.3.3.
+- Launcher fixes: a network folder is refused as the game folder with the reason shown, report zips never overwrite each other, and the update check runs again after a failed download.
+- Privacy: the programs no longer carry folder paths of the PC they were built on, and the ScriptHook VI core is built from exactly the source published beside it.
+- No shader cache rebuild.
+- Tested: a full play session on our PC (16 GB NVIDIA card, Series X profile): no errors, a clean exit, smoother frame rate. Three small safety fixes made after that session pass all automated tests (1,646 layer tests, the launcher's tests).
+- Not tested yet: co-op, a different PC or graphics card, an 8 GB card, and this version arriving through an update.
+
 ## 2.3.3
 
 - A new look for the launcher: a calm sunset waterfront behind the pages, with gentle motion that stops when Windows asks for reduced motion.
