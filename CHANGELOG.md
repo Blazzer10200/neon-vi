@@ -2,6 +2,18 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.3.0
+
+- 8 GB cards (such as the RTX 5060): far fewer blurry textures. The texture pool now grows for a busy scene while the card has room, and textures are packed into fuller blocks of card memory so empty blocks go back. In an 8 GB setup on our test PC, refused texture loads fell from 138 million a minute to under 1 million, the card stayed inside its memory limit, and the frame rate did not drop.
+- Cards with less than 10 GB: the game's shared render memory is kept on the card first, ahead of other data (from larp; larp measured an RTX 3070 Ti going from about 8 to 18-20 fps in a heavy scene).
+- Less memory held: the layer hands unused memory back to Windows sooner, and the shader workers wait when Windows runs short of free memory.
+- The log now explains frames longer than 65 ms and watches the session for problems, so a report shows more.
+- The newest larp fixes: the title's memory pool gets its full size, a fix for language detection on some PCs, and a fix for long install paths.
+- The F9 panel no longer shows its own compiling line; the compile card shows that.
+- The launcher's updater is newer (Velopack 1.3).
+- Your shader cache is kept: this update does not rebuild it.
+- Not tested yet: a real 8 GB card (tested in an 8 GB setup on a 16 GB card); this update arriving through the launcher in an installed copy (the update path was tested with a stand-in).
+
 ## 2.2.0
 
 - Send a problem report in one click: the launcher's Logs page (Send a report) or the new Report tab in the game's F10 menu. Pick what went wrong and press Send; your logs, settings and a short PC summary reach the Neon VI team and you get a number like NV-AB12CD to pass on. Nothing is sent unless you press Send.
