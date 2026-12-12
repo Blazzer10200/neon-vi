@@ -2,6 +2,17 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.3.3
+
+- A new look for the launcher: a calm sunset waterfront behind the pages, with gentle motion that stops when Windows asks for reduced motion.
+- Use the launcher with your controller: A selects, B goes back, LB and RB switch pages, the d-pad or left stick moves, the right stick scrolls. It pauses while the game runs.
+- One Versions & updates menu at the top right: the launcher and layer versions, release notes, download progress and the restart button, on every page.
+- Play opens on its Setup tab, with the profile comparison one tab over; after a crash, its buttons open the right tab of the Logs page.
+- Settings show which edits are not saved yet and can undo them.
+- Fixes: drafts, folder choices and the Co-op page no longer get overwritten by an older answer, and streamer mode now hides remembered folder paths too.
+- Same layer as 2.3.2: no shader cache rebuild.
+- Tested: every page and menu with sample data, keyboard and simulated controller navigation, and the update flow with sample data. Not tested yet: a real controller in the launcher, and this version installed through an update.
+
 ## 2.3.2
 
 - Local-light shadows: the fix in the four shaders that smooth them is now really included. 2.3.1 went out with the old versions of those shaders by a packing mistake; everything else in 2.3.1 was in.
