@@ -114,8 +114,9 @@ it in the background, and **Restart now** installs it.
 | Tab | What it holds |
 | --- | --- |
 | **Picture** | Four presets (Quality, Balanced, Smooth, Performance) with the one recommended for your PC marked. Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
-| **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. |
+| **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. |
 | **Controller** | How to open the Neon VI menu in the game on your controller, what each button does in it, and the DualSense trigger switch. |
+| **Overlay** | The performance panel: show it at start or only with `F9`; FPS only, Essentials or Expanded; which readings it shows; Corner, Split or Strip layout and its corner; size, text size, background and colour. The same settings are in the Neon VI menu, Performance tab. |
 | **Streamer** | Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x). In the game the same switches are in the Neon VI menu, Game tab. While the clean picture is on, `F9` shows nothing. |
 | **Shaders** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. |
 
@@ -161,7 +162,7 @@ The game itself is played with the controller. These keys belong to Neon VI:
 | Key | What it does |
 | --- | --- |
 | `F10` | Opens the same Neon VI menu, for when a keyboard is at hand. |
-| `F9` | Shows the performance overlay. |
+| `F9` | Shows or hides the performance panel (its detail and layout: Settings > Overlay, or F10 > Performance). |
 | `Alt+Enter` | Switches between borderless and windowed. |
 
 ## Troubleshooting
@@ -216,7 +217,7 @@ The Neon VI layer (`bin\neonvi.exe`) is free software under **GPL-3.0-or-later**
 carries the exact source it was built from, as `NeonVI-<version>-layer-source.zip`.
 
 The layer is a modified version of [larp](https://github.com/larpcity/larp) by gamingwithhomie and
-contributors. larp builds on [VIctory](https://github.com/Marvisak/VIctory) by Marvisak and
+contributors. larp builds on VIctory by Marvisak and
 contributors, and on [Darner](https://github.com/tyr0nsur/Darner) and its contributors.
 
 The trainer is [ScriptHook VI](https://github.com/modpapi/scripthook-vi) by its contributors

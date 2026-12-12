@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.5.0
+
+- One performance panel on `F9`: FPS only, Essentials or Expanded, with a marker on the frame graph where a hitch happened. Set its layout (Corner, Split, Strip), size, text, colour and readings in the launcher's new Settings > Overlay tab or in F10 > Performance.
+- A cleaner launcher: Settings has a Storage tab that shows everything Neon VI keeps on your PC and cleans up old reports, the version menu says which layer build your next start runs, Play warns before a first shader build when the drive is too full, and the background stands still. If you chose an experimental build that is older than this release, Play goes back to the stable one. Co-op shows as coming soon and stays closed in this release.
+- Streamer mode: with Clean game picture on, the log mark's ring no longer shows; with Hide personal info on, the trainer's notes and the classic menu name no folder of yours.
+- The launcher and the F10 menu now share display mode, DualSense triggers, texture budget and console profile: a change in one shows in the other, and saving in the launcher no longer undoes a change made in F10.
+- Uninstall copies your saves to Documents\Neon VI saves first, and removes nothing if that copy fails.
+- Steadier textures: compaction no longer moves a texture the game may be reading (from our audit), and the card memory allocator finds free space faster (from larp).
+- F10 fixes: the reset question no longer survives closing the menu, Undo on the shader heap row no longer asks for a size you never had, and the Report tab has its own note. A pad that drops out shows as disconnected again.
+- Report and log fixes: hitch lines name what took the time, very long logs no longer make a report too big to send, and translations still in use are no longer cleared from the shader cache.
+- No shader cache rebuild. Every release now carries the GPL text and the licences of the fonts, libraries and DLLs it ships.
+- Tested: the panel's details, F9, F10 and streamer mode in the game on our PC (16 GB NVIDIA card, Series S profile); every launcher and layer automated test; the launcher's settings against a test package.
+- Not tested yet: the Split and Strip layouts and text size in the game, the changes made after our last play session (shared settings, the fixes above, the launcher pages, the streamer fixes) in the game, co-op, an 8 GB card, and this version arriving through an update.
+
 ## 2.4.0
 
 - Smoother play: the layer now sleeps until the graphics card is done instead of checking every millisecond, lets go of the texture lock sooner, and no longer holds processors with two core clusters (such as a Ryzen 9) to one cluster (all from larp).
