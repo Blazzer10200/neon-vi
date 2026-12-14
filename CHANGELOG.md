@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.6.3
+
+- A new update button: the version in the top bar turns into "Update to …" when an update is ready, and one press downloads it. The Updates panel shows what the update brings, its size and one clear action, with no scrolling to reach it.
+- After an update, the launcher greets you with what changed and confirms your settings were kept.
+- The layer build choice is gone from the Play page. An experimental build still on disk can be removed, or you can go back to the stable one, from the Updates panel.
+- A cleaner launcher throughout: the Settings, Logs, About and Setup pages are aligned at every window size, Streamer mode's options show only while it is on, Setup keeps one size on every step and shows the end of a long game path, and no scroll bar flashes up when you switch tabs.
+- Launcher only: the layer is 2.6.2's, unchanged. No shader cache rebuild.
+- Tested: every launcher automated test; every page checked at four window sizes for overlap, cut-off text and scrolling.
+- Not tested yet: an update arriving and installing through the new button, and this version arriving through an update.
+
 ## 2.6.2
 
 - Co-op: when you join a friend from far away, you are moved right beside them once. Everyone plays their own save, so before this a friend could start kilometres away, where the two of you could not see each other.
