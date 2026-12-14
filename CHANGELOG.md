@@ -2,6 +2,14 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.0.3
+
+- Textures that the game shows through a second format (it reads the same picture as another kind of texture) are copied again after the game draws into the original, so they no longer stay stale or flicker until the next change (from larp #6694; Xiaohu ships the same fix).
+- After the graphics card is lost or runs out of memory, the layer stops retrying the pipeline it was making instead of trying it again and again (from larp #4682).
+- No shader cache rebuild: your cache from 3.0.0 is kept.
+- Tested: every layer automated test (1,933, 8 of them new); the layer builds and packs. 3.0.2, which this builds on, was played for about 6 hours on our PC over three sessions.
+- Not tested yet: this version in a play session, an 8 GB card, and this version arriving through an update.
+
 ## 3.0.2
 
 - Reports now show whether 3.0.1's sun-shadow smoothing was on, off or in its every-other-frame test mode when you marked a moment, so a report about shadow static tells us which one you saw.
