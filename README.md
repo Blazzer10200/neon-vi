@@ -32,6 +32,7 @@
 - [Updates](#updates)
 - [Settings](#settings)
 - [The Neon VI menu](#the-neon-vi-menu) and its [Trainer](#trainer)
+- [Co-op](#co-op)
 - [Keys](#keys)
 - [Troubleshooting](#troubleshooting)
 - [Reporting a bug](#reporting-a-bug)
@@ -108,17 +109,18 @@ it in the background, and **Restart now** installs it.
 
 - An update is never installed while the game is running.
 - Your settings, saves, shader cache and logs are kept.
+- When an update changes how the shaders are made, **Play** first asks you to rebuild them: the game
+  opens, builds them and closes by itself, once.
 
 ## Settings
 
 | Tab | What it holds |
 | --- | --- |
-| **Picture** | Four presets (Quality, Balanced, Smooth, Performance) with the one recommended for your PC marked. Language, resolution and frame-rate cap. Upscaler (DLSS or FSR) with its mode and sharpening. Frame generation and NVIDIA Reflex. Texture detail, motion blur and exposure. |
-| **Launcher** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. |
+| **General** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x); in the game the same switches are in the Neon VI menu, Game tab, and while the clean picture is on, `F9` shows nothing. |
+| **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, texture detail, motion blur and exposure are on the same tab. |
+| **Overlay** | The performance panel: show it at start or only with `F9`; FPS only, Essentials or Expanded; which readings it shows; Corner, Split or Strip layout and its corner; size, text size, background and colour. The same settings are in the Neon VI menu, Overlay tab. |
 | **Controller** | How to open the Neon VI menu in the game on your controller, what each button does in it, and the DualSense trigger switch. |
-| **Overlay** | The performance panel: show it at start or only with `F9`; FPS only, Essentials or Expanded; which readings it shows; Corner, Split or Strip layout and its corner; size, text size, background and colour. The same settings are in the Neon VI menu, Performance tab. |
-| **Streamer** | Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x). In the game the same switches are in the Neon VI menu, Game tab. While the clean picture is on, `F9` shows nothing. |
-| **Shaders** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. |
+| **Storage** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. Logs, save backups and the launcher's update package, with their sizes. |
 
 To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
 saves, shader cache and logs. In your game folder it leaves the `shvi` folder the trainer uses;
@@ -134,11 +136,13 @@ and on PlayStation pressing the touchpad counts as Share or Create.
 
 In the menu: the D-pad or left stick moves, LB and RB (L1 and R1) switch tabs, and A (✕) changes
 a setting. Left and right alone change nothing, so a stray flick of the stick is harmless; to step
-a value with them, hold LT (L2), which also shows the game behind the menu. X (□) sets a row back
-to its default, Y (△) the whole tab. Rows you changed are marked with what they were, and closing
+a value with them, hold LT (L2), which also shows the game behind the menu. Every row shows its
+real value; dimmed values are the game's own. X (□) hands a row back to the game, Y (△) the whole tab. Rows you changed are marked with what they were, and closing
 the menu after a change lists every change first: keep them all, or undo one or all.
 
-The tabs: Picture, More graphics, Performance, Controller, Game, Report, Menu and Trainer. The launcher's
+The tabs: Picture (resolution, upscaler, frame generation, Reflex, frame-rate cap), Display (window,
+sync, colour, blur, HUD), Graphics (the game's own options in seven groups), Performance, Overlay,
+Controller, Game, Report, Menu and Trainer. The launcher's
 Settings, Controller tab, shows the buttons too.
 
 ### Trainer
@@ -155,6 +159,20 @@ hides the tab altogether.
 To run it, Neon VI puts a `shvi` folder in your game folder at each start: the trainer plugin, its
 table of the game's functions, and two switches.
 
+## Co-op
+
+Play one world with up to three friends, each on their own PC with their own copy of the game. The
+PCs find each other through [Tailscale](https://tailscale.com) (free): install it on every PC and
+sign in to one tailnet. On the launcher's **Co-op** page, one player chooses **Host** and sends
+the invite from that page; each friend chooses **Join** and picks the host's PC from their tailnet
+(or types the address from the invite). Then everyone presses **Play**: the session starts once
+you are in the world.
+
+- Shared: the players themselves, their cars, the clock and the weather (the host's).
+- Not yet: shooting and melee between players.
+- **Ghost test** draws your own movement two seconds late as a second player, to see that co-op
+  works on your PC without a friend.
+
 ## Keys
 
 The game itself is played with the controller. These keys belong to Neon VI:
@@ -162,7 +180,7 @@ The game itself is played with the controller. These keys belong to Neon VI:
 | Key | What it does |
 | --- | --- |
 | `F10` | Opens the same Neon VI menu, for when a keyboard is at hand. |
-| `F9` | Shows or hides the performance panel (its detail and layout: Settings > Overlay, or F10 > Performance). |
+| `F9` | Shows or hides the performance panel (its detail and layout: Settings > Overlay, or F10 > Overlay). |
 | `Alt+Enter` | Switches between borderless and windowed. |
 
 ## Troubleshooting

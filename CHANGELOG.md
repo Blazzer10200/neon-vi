@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.6.0
+
+- Automatic picture settings: the launcher picks resolution, upscaler mode and frame generation for your graphics card's memory and your screen, and keeps them set before every start. A Sharper / Automatic / Smoother slider moves it one step either way, and any change you make yourself (in the launcher or in F10) switches it to Manual and keeps your settings.
+- A simpler Settings page: five tabs (General, Picture, Overlay, Controller, Storage), streamer mode on the General tab, the overlay's readings as one grid, and quieter scroll bars.
+- A reorganized F10 menu: Picture holds what most players change, Display the window, sync, blur and HUD, Overlay the performance panel, and the game's own graphics options sit in seven groups (lighting, shadows, reflections, textures, distance, detail, advanced). Every row shows its real value, such as Medium or High, instead of "Default", and the list opens on it; Reset row still hands a row back to the game.
+- Co-op opens: play one world with up to three friends, each on their own PC, linked through Tailscale. Set it up on the launcher's Co-op page. Players, cars, clock and weather are shared; shooting and melee between players are not yet.
+- 8 GB graphics cards: when the game's texture streaming is out of memory, its threads now wait briefly for memory to be freed instead of asking again millions of times a minute (from larp). Cards under 12 GB also log their memory use every 30 seconds, so a report shows where it went.
+- Steadier play: saves are written in order off the game's thread, fewer stalls when textures stream in, streaming file reads retry a failed read, and many graphics fixes (all from larp and VODKA).
+- Picture: sun shadows keep their fine detail, the Ultra reflection stripes are fixed, and reflection and global illumination quality changed in F10 take effect at the next start.
+- A log mark (View + D-pad down) now also saves a picture of the frame.
+- This update rebuilds the shader cache once. Play asks for it first: the game opens, builds the shaders and closes by itself (about 12 to 18 minutes on our PC), then you press Play.
+- Tested: short play sessions of this layer without the 8 GB change, the new F10 menu and co-op on our PC (16 GB NVIDIA card, no errors, clean exits); every launcher and layer automated test; co-op's 562 network checks between two programs on one PC; the F10 menu's pages drawn by its own painter outside the game; the rebuild question on the launcher, and a start of this build through it that built every pipeline and closed by itself (no errors).
+- Not tested yet: an 8 GB card, the 8 GB change in the game, the new F10 menu in the game, co-op in the game or between two PCs, Automatic settings saving and starting on a real install, and this version arriving through an update.
+
 ## 2.5.0
 
 - One performance panel on `F9`: FPS only, Essentials or Expanded, with a marker on the frame graph where a hitch happened. Set its layout (Corner, Split, Strip), size, text, colour and readings in the launcher's new Settings > Overlay tab or in F10 > Performance.
