@@ -2,6 +2,13 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.0.2
+
+- Reports now show whether 3.0.1's sun-shadow smoothing was on, off or in its every-other-frame test mode when you marked a moment, so a report about shadow static tells us which one you saw.
+- No shader cache rebuild: your cache from 3.0.0 is kept.
+- Tested: every layer automated test, including a new one for this; the layer builds and packs.
+- Not tested yet: the smoothing in a play session (neither 3.0.1 nor 3.0.2 has been run in the game), an 8 GB card, and this version arriving through an update.
+
 ## 3.0.1
 
 - Less static in sunlit shadows: the soft edges of sun shadows (worst where furniture meets the floor in a sunny room) are drawn by the game as a fine dither that changes every frame. The layer now smooths that dither once a frame, only where light meets shadow and only across the same surface, before the game lights the scene (from larp issue #6617, measured there on an AMD card).
