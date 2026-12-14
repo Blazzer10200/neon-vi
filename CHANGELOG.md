@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.6.1
+
+- Co-op fixes: a host whose game started before Tailscale was connected now starts listening by itself within 5 seconds, instead of staying at "Not listening" until the next start.
+- The Co-op page has a Session password field: everyone in a session types the same one, or everyone leaves it empty. The host's invite carries it. Before, a password set by hand in coop.ini could not be seen on the page, and friends were turned away without knowing why.
+- A clearer Co-op page: Play alone, Host a game and Join a friend, and the friend's PC chosen with one press from your tailnet.
+- 8 GB graphics cards: with Automatic picture settings, a session that ran short of card memory makes the next start one step lighter (upscaler mode first, then frame generation off, then a lighter mode, then at most 1920x1080; textures are never touched). Two clean sessions in a row take a step back. A report now marks card memory spilling into the PC's memory as a warning when the game sat at its memory limit most of the time.
+- No shader cache rebuild.
+- Tested: every launcher and layer automated test; co-op's 562 network checks between two programs on one PC; the Co-op page in a browser with sample data.
+- Not tested yet: co-op between two PCs, the host's retry in the game, the lighter steps on a real 8 GB card, and this version arriving through an update.
+
 ## 2.6.0
 
 - Automatic picture settings: the launcher picks resolution, upscaler mode and frame generation for your graphics card's memory and your screen, and keeps them set before every start. A Sharper / Automatic / Smoother slider moves it one step either way, and any change you make yourself (in the launcher or in F10) switches it to Manual and keeps your settings.
