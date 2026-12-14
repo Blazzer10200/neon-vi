@@ -2,6 +2,17 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.7.0
+
+- 8 GB graphics cards: when the card runs short of memory, the layer gives back its own spare memory (heaps made ahead and idle scratch space), so more of the card is left for the game's textures. Cards with room keep everything, as before.
+- A trainer in seven plain pages: Quick, Player, Weapons, Vehicles, Teleport, World and Camera. Weapons (116 in 14 types) and vehicles are picked by name, and rows that did nothing in the game are gone. ScriptHook VI is updated to v0.6.0.
+- The F10 menu is controller-first throughout: on the keyboard only F10 opens it, the mouse and keyboard rows and the Menu style switch are gone, and the shoulder buttons and Back now work on every tab. The trainer's notes are translated into every menu language.
+- Reports: card memory spilling into the PC's memory is no longer overstated early in a session.
+- Setup recommends the Series S profile on every card, and no longer says Series X is for 16 GB cards and up.
+- This update rebuilds the shader cache once. Play asks for it first: the game opens, builds the shaders and closes by itself (about 12 to 18 minutes on our PC last time), then you press Play.
+- Tested: every launcher and layer automated test; this layer in a 15-minute play session on our PC after its shader cache rebuild (16 GB NVIDIA card: no errors, clean exit); the new trainer and F10 menu in an earlier session (cars spawned by pick, a weapon given by name, free camera).
+- Not tested yet: the 8 GB memory change on a real 8 GB card (on a 16 GB card it stays idle), and this version arriving through an update.
+
 ## 2.6.3
 
 - A new update button: the version in the top bar turns into "Update to …" when an update is ready, and one press downloads it. The Updates panel shows what the update brings, its size and one clear action, with no scrolling to reach it.
