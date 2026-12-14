@@ -47,7 +47,7 @@
   size, downloads in the background, and installs on a restart.
 - **Picture settings in one place.** Resolution, DLSS or FSR upscaling, frame generation and more,
   without editing a file.
-- **Two console profiles.** Series S for graphics cards with 8 to 12 GB, Series X for 16 GB and more.
+- **Two console profiles.** Series S, recommended on every card: lighter textures, steadier performance. Series X is heavier: full textures and effects, and more card memory.
   The Play page compares the two for your card.
 - **Controller play.** Xbox and PlayStation controllers work out of the box, and holding View
   (Create, Share) for a second opens the Neon VI menu over the game.
@@ -87,7 +87,7 @@ The launcher walks you through three steps:
 2. **Check your graphics card.** On an NVIDIA card, choose **Apply fix** (Windows asks for
    administrator rights). On a PC with two graphics chips, choose **Open graphics settings** and
    set Neon VI to **High performance**.
-3. **Pick a console profile.** Series S for 8 to 12 GB cards, Series X for 16 GB and more.
+3. **Pick a console profile.** Series S is recommended on every card; Series X is heavier.
 
 Then press **Play**. The launcher sets the picture for your screen and graphics card; you can
 change it under Settings, Picture.
