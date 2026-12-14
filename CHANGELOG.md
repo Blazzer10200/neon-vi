@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 2.6.2
+
+- Co-op: when you join a friend from far away, you are moved right beside them once. Everyone plays their own save, so before this a friend could start kilometres away, where the two of you could not see each other.
+- Co-op: a friend who plays the same story character as you is now drawn as that character, not as a stranger. Set `story_copy = 0` in coop.ini to get the old stand-in back.
+- Co-op fixes: a player who left no longer comes back as a nameless copy, a friend whose connection drops stops walking instead of walking on, damage is not applied across a loading screen or a character switch, and the Co-op page no longer shows an old error once the session is running.
+- Reports now include co-op's own log, so a crash during a session can be traced on both PCs.
+- No shader cache rebuild.
+- Tested: every launcher and layer automated test; co-op's 573 network checks between two programs on one PC.
+- Not tested yet: these co-op changes in the game, a second copy of a story character over a long session, and this version arriving through an update.
+
 ## 2.6.1
 
 - Co-op fixes: a host whose game started before Tailscale was connected now starts listening by itself within 5 seconds, instead of staying at "Not listening" until the next start.
