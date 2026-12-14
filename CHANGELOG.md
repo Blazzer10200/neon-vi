@@ -2,6 +2,18 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.0.0
+
+- Smoother close-ups on NVIDIA cards: the shadow pass for characters and hair no longer runs in a slow lockstep form on 32-lane graphics cards (from Whiskey v0.1.2, which measured about 66 ms down to 1 ms for that pass on an RTX 3080 Ti).
+- Fewer small stutters: the layer no longer holds a frame to tidy texture memory while another thread is busy with it, and it batches the small copies the game asks for each frame (from VODKA v0.7.1).
+- 8 GB graphics cards: texture memory is tidied earlier, before the card runs short, and upload memory is reused instead of growing.
+- Picture fixes: green and orange-red fringes along water and shorelines at night are fixed at their cause (from Whiskey v0.1.2); shadows from street lights and other local lights are read correctly (VODKA #2806); particle effects and barriers on NVIDIA cards follow the console's order (VODKA v0.7.1).
+- Windows no longer slows the game's threads down to save power on Intel processors with fast and efficient cores.
+- Safer: the launcher's link to the running game uses a stronger key that never leaves your PC in a report, and the report screen says exactly what a report holds and where it goes.
+- This update rebuilds the shader cache once. Play asks for it first: the game opens, builds the shaders and closes by itself (about 12 to 18 minutes on our PC), then you press Play.
+- Tested: every launcher and layer automated test (layer 1,920, launcher 140); this layer in an 18-minute play session on our PC after its shader cache rebuild (RTX 4070 Ti SUPER, 16 GB: no errors, clean exit; smoother, with better lighting, reflections and shadows to the eye).
+- Not tested yet: an 8 GB card, a processor other than our Intel Core i7-13700K, a side-by-side frame rate measurement against 2.7.0, and this version arriving through an update.
+
 ## 2.7.0
 
 - 8 GB graphics cards: when the card runs short of memory, the layer gives back its own spare memory (heaps made ahead and idle scratch space), so more of the card is left for the game's textures. Cards with room keep everything, as before.
