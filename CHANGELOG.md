@@ -2,6 +2,14 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.0.1
+
+- Less static in sunlit shadows: the soft edges of sun shadows (worst where furniture meets the floor in a sunny room) are drawn by the game as a fine dither that changes every frame. The layer now smooths that dither once a frame, only where light meets shadow and only across the same surface, before the game lights the scene (from larp issue #6617, measured there on an AMD card).
+- If the static still bothers you, raising Global illumination quality in the F10 Graphics tab to high helps as well (takes effect after a restart).
+- No shader cache rebuild: your cache from 3.0.0 is kept.
+- Tested: every layer automated test; the layer builds and packs.
+- Not tested yet: the smoothing in a play session (this release has not been run in the game), an 8 GB card, and this version arriving through an update.
+
 ## 3.0.0
 
 - Smoother close-ups on NVIDIA cards: the shadow pass for characters and hair no longer runs in a slow lockstep form on 32-lane graphics cards (from Whiskey v0.1.2, which measured about 66 ms down to 1 ms for that pass on an RTX 3080 Ti).
