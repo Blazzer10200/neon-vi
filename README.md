@@ -51,7 +51,7 @@
   The Play page compares the two for your card.
 - **Controller play.** Xbox and PlayStation controllers work out of the box, and holding View
   (Create, Share) for a second opens the Neon VI menu over the game.
-- **A trainer in the menu.** Story-mode cheats in plain words, locked behind a warning until you
+- **A trainer beside the game.** Story-mode cheats in plain words, locked behind a warning until you
   unlock them, with your saves copied first.
 - **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
   picture and holds a steady frame rate for a stream or a recording.
@@ -129,32 +129,35 @@ delete that folder by hand if you want it gone.
 ## The Neon VI menu
 
 Hold View (Create on PS5, Share on PS4, Back on other controllers) for one second to open the
-Neon VI menu over the game; a ring fills while you hold. Holding it again, or B (○), closes it.
+Neon VI menu over the game; a bar at the bottom fills while you hold. Holding it again, or B (○), closes it.
 A short press still opens the game's map. While the menu is open the game gets no buttons.
 Holding View + Menu (Create + Options, Share + Options, Back + Start) or LB + RB + View works too,
 and on PlayStation pressing the touchpad counts as Share or Create.
 
-In the menu: the D-pad or left stick moves, LB and RB (L1 and R1) switch tabs, and A (✕) changes
-a setting. Left and right alone change nothing, so a stray flick of the stick is harmless; to step
-a value with them, hold LT (L2), which also shows the game behind the menu. Every row shows its
-real value; dimmed values are the game's own. X (□) hands a row back to the game, Y (△) the whole tab. Rows you changed are marked with what they were, and closing
-the menu after a change lists every change first: keep them all, or undo one or all.
+The menu is a panel at the left with the game live beside it, and the world waits while it is open
+(Menu tab: paused, slowed or running; never during co-op). The D-pad or left stick moves, LB and
+RB (L1 and R1) switch tabs, left and right change a row at once, and A (✕) opens a row's list.
+X (□) puts a row back to what it was when you opened the menu; Y (△) shows its old value until your
+next press. Each tab counts what you changed, and closing the menu after a change lists every
+change first: keep them all, or undo one or all. The menu clicks softly as you move (Menu tab:
+soft, full or off).
 
 The tabs: Picture (resolution, upscaler, frame generation, Reflex, frame-rate cap), Display (window,
 sync, colour, blur, HUD), Graphics (the game's own options in seven groups), Performance, Overlay,
-Controller, Game, Report, Menu and Trainer. The launcher's
+Controller, Game, Report and Menu. The launcher's
 Settings, Controller tab, shows the buttons too.
 
 ### Trainer
 
-The Trainer tab drives the trainer of [ScriptHook VI](https://github.com/modpapi/scripthook-vi)
+Hold View and the D-pad's right for a second, once you are in the world, to open the trainer's own
+menu beside the game at the right. It drives the trainer of [ScriptHook VI](https://github.com/modpapi/scripthook-vi)
 in story mode: player, weapons, vehicle, spawning, teleport, time, weather and world. It starts
 locked behind a warning, because what it changes can stay in your saves and some rows can break
 a mission or crash the game. Holding A (✕) for two seconds on the warning copies your saves to
 `data\7952987A\trainer-backups\` (the newest five copies are kept) and unlocks it until the game
-closes. Rows that cannot be undone ask for a second press. Rows marked untested are locked until
-you allow experimental features on the trainer's settings page. The Game tab's **Trainer** row
-hides the tab altogether.
+closes. It opens on your Favorites (Y adds or removes one, X moves it up); LB and RB go through
+its pages, and B closes it. Rows that cannot be undone ask for a second press. The Game tab's
+**Trainer shortcut** row switches the shortcut off.
 
 To run it, Neon VI puts a `shvi` folder in your game folder at each start: the trainer plugin, its
 table of the game's functions, and two switches.
@@ -210,7 +213,10 @@ You get a number like `NV-AB12CD`: pass it on with what you did and saw. A repor
 your last three starts, your Neon VI settings, and a short summary of your PC (Windows version,
 processor, graphics card and driver, memory and page file, monitors, and whether programs such as
 OBS or Discord were running). Your Windows user name is taken out. It goes only to the Neon VI
-team, and nothing is sent until you choose Send.
+team, and nothing is sent until you choose Send, unless you allowed **Send crash reports
+automatically** (Play asks once; off until you allow it; Settings, General changes it): then a game
+that ends abnormally, not by your pressing Stop, sends one by itself, at most one every 10 minutes
+and five a day.
 
 Without a connection: **Logs**, then **Export logs** makes the same zip;
 [open an issue](https://github.com/Blazzer10200/neon-vi/issues/new/choose) and attach it.
@@ -228,13 +234,14 @@ you to the `logs` folder inside the install folder. Next to it:
 | `logs\` | The logs of the last three starts, `health.csv` of the last start, and reports you made. |
 | `options.ini`, `game-dir.txt` | The launcher's options and the path of your game folder. |
 | `report-id.txt` | A random number that ties your reports together. |
+| `auto-reports.txt` | The times of automatic crash reports, kept 24 hours for their limit. |
 
 ## Source, license and credits
 
 The Neon VI layer (`bin\neonvi.exe`) is free software under **GPL-3.0-or-later**. Every release
 carries the exact source it was built from, as `NeonVI-<version>-layer-source.zip`.
 
-The layer is a modified version of [larp](https://github.com/larpcity/larp) by gamingwithhomie and
+The layer is a modified version of [larp](https://git.larpcity.xyz/larpcity/larp) by gamingwithhomie and
 contributors. larp builds on VIctory by Marvisak and
 contributors, and on [Darner](https://github.com/tyr0nsur/Darner) and its contributors.
 
