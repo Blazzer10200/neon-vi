@@ -2,6 +2,19 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.1.0
+
+- A new F10 menu: a panel at the left with the tabs and their rows, the game live beside it. Hold View for a second to open or close it (a small bar at the bottom fills as you hold). Left and right change a row at once; X puts the row back to what it was when you opened the menu, and Y shows the old value until your next press. Each tab counts what you changed, and a frame-rate card sits under the tabs.
+- The world waits while F10 is open (F10 > Menu > World while open: paused, slowed or running; never during co-op), and the menu clicks softly as you move (Menu sounds: soft, full or off).
+- The trainer has its own menu: hold View and the D-pad's right for a second once you are in the world. It opens beside the game at the right, on your Favorites (Y adds or removes one, X moves it up), and LB and RB go through its pages. The F10 menu no longer has a Trainer tab; F10 > Game > Trainer shortcut switches the shortcut off.
+- The F9 performance panel steps aside while F10 is open, and its distance from the screen's edge is yours to choose (flush, close or roomy; F10 > Overlay or the launcher's Overlay tab).
+- Streamer mode: its clean picture also hides the F10 frame-rate card. Play now saves Settings you changed and did not save yet, so streamer mode switched on and then Play really starts the game with it.
+- Picture: DLSS Ray Reconstruction is on for NVIDIA cards (from VODKA); the sun no longer flickers between light and shade after loading, and far objects no longer flicker; lamp-lit character shadows are smooth (from larp #5912 and #5601); Alt+Tab under HDR no longer flashes white; and several shader fixes from larp.
+- The launcher can send a crash report by itself when the game ends abnormally, only if you allow it (Play asks once). About has Verify files and Repair.
+- Safety fixes from a full review: Apply fix runs as administrator only the game file this release shipped, a network folder named in the game's settings is never contacted, and a log bundle no longer carries the key of the launcher's link to the game.
+- This update rebuilds the shader cache once. Play asks for it first: the game opens, builds the shaders and closes by itself, then you press Play.
+- Tested: every layer automated test (2,121) and every launcher one (154); the new menu, the trainer's menu and streamer mode in play sessions of 30, 12 and 3 minutes on our PC (RTX 4070 Ti SUPER, 16 GB: no errors, clean exits).
+- Not tested yet: an 8 GB card, this version arriving through an update, Repair on an installed copy, an automatic report after a real crash, and co-op.
 ## 3.0.3
 
 - Textures that the game shows through a second format (it reads the same picture as another kind of texture) are copied again after the game draws into the original, so they no longer stay stale or flicker until the next change (from larp #6694; Xiaohu ships the same fix).
