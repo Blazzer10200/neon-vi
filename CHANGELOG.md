@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.1.1
+
+- Entering the world stalls less: the passes Ray Reconstruction and sharpening need are made while the game loads, not on your first frame in the world (that freeze went from 1.15 to 0.6 seconds on our PC).
+- On cards with less than 10 GB, the spare DLSS upscaler is let go once Ray Reconstruction runs steadily, which leaves more card memory for the game (from VODKA's idea).
+- The launcher's shader build page counts the way the game does, and gives a time left once it can estimate one; reports list the settings that were in force; the graphics scheduling note shows only when it is really switched off.
+- Long frames in the log name what they waited on, step by step, so reports can tell texture loading, first-use work and waiting on the card apart.
+- No shader cache rebuild: your cache from 3.1.0 is kept.
+- Tested: every layer automated test and every launcher one (158); a 24-minute city session on our PC (RTX 4070 Ti SUPER, 16 GB): 5 long frames per 10 minutes, none over a quarter second after entering the world, no error lines, clean exit.
+- Not tested yet: an 8 GB card, this version arriving through an update, and co-op.
+
 ## 3.1.0
 
 - A new F10 menu: a panel at the left with the tabs and their rows, the game live beside it. Hold View for a second to open or close it (a small bar at the bottom fills as you hold). Left and right change a row at once; X puts the row back to what it was when you opened the menu, and Y shows the old value until your next press. Each tab counts what you changed, and a frame-rate card sits under the tabs.
