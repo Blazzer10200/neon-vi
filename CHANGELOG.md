@@ -2,6 +2,19 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.2.1
+
+- Trainer: tap View twice quickly to open it (a single tap still reaches the game). The world pauses or slows while it is open, as the F10 menu's setting says, and the unlock warning shows only once.
+- Trainer: a new Weapons row, Fix an empty throwables slot, for when a gun store says your explosives are full but the weapon wheel's slot is empty (seen on Lucia): it clears frag grenades, sticky bombs and molotovs so you can buy them again. Your save is never edited.
+- F10 menu: A opens a row's list of choices, and left or right on the D-pad no longer changes a setting by accident.
+- HDR: DLSS frame generation is told the picture is HDR10, and the interface's see-through edges are blended correctly over HDR (from larp #251 and #240).
+- DLSS starts its history fresh after a pause of more than a second, so the first frames after a menu or a load do not smear (from larp #239).
+- Stability: game-data reads that Windows refuses for lack of resources (error 1450) are retried in smaller pieces instead of stopping the game (larp #255); a controller that fails to open is tried again (larp #285); oversized compute dispatches are cut to the card's limit (larp #286); fixes to texture updates after the layer's own writes and to overlapping audio buffers (larp #207, #238).
+- Loading threads run at normal priority, so a line of dialogue or a message on screen no longer comes late on CPUs with few cores (larp #233).
+- No shader cache rebuild.
+- Tested: every layer automated test (2,208) and every launcher one (163); this layer in a 19-minute session on our PC (RTX 4070 Ti SUPER, 16 GB; the throwables row's wording changed after): median 38.5 fps, 3.6 long frames per 10 minutes, no error lines, clean exit; the throwables fix took Lucia's three stuck types from 5 to 0 and the store sold grenades again.
+- Not tested yet: an 8 GB card, this version arriving through an update.
+
 ## 3.2.0
 
 - Things at the edge of the screen are no longer culled by mistake: the layer's depth-pyramid sampling honours the game's border, level bias and level clamp settings, as the console does (from larp #171). On our PC the blocky edges along car windshields are gone.

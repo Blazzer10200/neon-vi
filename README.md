@@ -135,8 +135,9 @@ Holding View + Menu (Create + Options, Share + Options, Back + Start) or LB + RB
 and on PlayStation pressing the touchpad counts as Share or Create.
 
 The menu is a panel at the left with the game live beside it, and the world waits while it is open
-(Menu tab: paused, slowed or running; never during co-op). The D-pad or left stick moves, LB and
-RB (L1 and R1) switch tabs, left and right change a row at once, and A (✕) opens a row's list.
+(Menu tab: paused, slowed or running; never during multiplayer). The D-pad or left stick moves, LB and
+RB (L1 and R1) switch tabs, and A (✕) changes a row: it flips a row of two values and opens the list
+of a longer one. Left and right never change a row, so a brushed D-pad changes nothing.
 X (□) puts a row back to what it was when you opened the menu; Y (△) shows its old value until your
 next press. Each tab counts what you changed, and closing the menu after a change lists every
 change first: keep them all, or undo one or all. The menu clicks softly as you move (Menu tab:
@@ -149,13 +150,13 @@ Settings, Controller tab, shows the buttons too.
 
 ### Trainer
 
-Hold View and the D-pad's right for a second, once you are in the world, to open the trainer's own
+Tap View twice quickly, once you are in the world, to open the trainer's own
 menu beside the game at the right. It drives the trainer of [ScriptHook VI](https://github.com/modpapi/scripthook-vi)
 in story mode: player, weapons, vehicle, spawning, teleport, time, weather and world. It starts
 locked behind a warning, because what it changes can stay in your saves and some rows can break
 a mission or crash the game. Holding A (✕) for two seconds on the warning copies your saves to
-`data\7952987A\trainer-backups\` (the newest five copies are kept) and unlocks it until the game
-closes. It opens on your Favorites (Y adds or removes one, X moves it up); LB and RB go through
+`data\7952987A\trainer-backups\` (the newest five copies are kept) and unlocks it; the warning shows once, and later starts copy your saves
+the same way before the trainer opens. It opens on your Favorites (Y adds or removes one, X moves it up); LB and RB go through
 its pages, and B closes it. Rows that cannot be undone ask for a second press. The Game tab's
 **Trainer shortcut** row switches the shortcut off.
 
