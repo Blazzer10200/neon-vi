@@ -2,6 +2,19 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.2.0
+
+- Things at the edge of the screen are no longer culled by mistake: the layer's depth-pyramid sampling honours the game's border, level bias and level clamp settings, as the console does (from larp #171). On our PC the blocky edges along car windshields are gone.
+- Water: the water lights' tiled version is ported, for the dark strips in open water when the camera pans (from VODKA v0.7.7, #2585).
+- On PCs with at least 14 GB of card memory and 20 GB of RAM, streamed geometry is made whole instead of tile-mapped, so it no longer waits on the card's tile mapping (from larp #5499 and #6792).
+- 8 GB graphics cards: the layer's heaps use VODKA v0.7.7's smaller layout by itself under a 10 GB budget, so less card memory sits idle in half-used heaps; streamed geometry's tile mappings go on the copy queue (from larp #134).
+- When Windows runs short of memory commit, the layer gives back its kept spare texture levels sooner (from larp #123). Ray tracing updates reuse the indices decoded for their full build (from larp #6364), and a missing wait after the distant windows' light culling is added (from larp #142).
+- Safety: the game's log no longer writes the key of the launcher's link to the game, every start from the launcher gets such a key, and the Logs page keeps it off the screen. Samplers the game describes in ways D3D12 does not take are made legal on every card.
+- The launcher's top bar says Single Player in the middle; Settings, Logs and About are small icons beside the version.
+- This update rebuilds the shader cache once. Play asks for it first: the game opens, builds the shaders and closes by itself (13 to 21 minutes on our PC), then you press Play.
+- Tested: every layer automated test (2,190) and every launcher one (163); this build in a 52-minute session on our PC (RTX 4070 Ti SUPER, 16 GB): median 40.6 fps, 6.8 long frames per 10 minutes, no error lines, clean exit.
+- Not tested yet: an 8 GB card, this version arriving through an update, and the water lights where they change anything.
+
 ## 3.1.1
 
 - Entering the world stalls less: the passes Ray Reconstruction and sharpening need are made while the game loads, not on your first frame in the world (that freeze went from 1.15 to 0.6 seconds on our PC).

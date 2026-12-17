@@ -194,7 +194,7 @@ The launcher's error screen shows the exit code.
 | --- | --- |
 | Exit code `78`, right at the start | The graphics card has no DirectX ray tracing. Neon VI cannot run on it. |
 | Exit code `-2005270523`, after the loading screen | The graphics card stopped answering. On NVIDIA, apply the graphics card fix from setup. On an 8 to 12 GB card, choose the Series S profile and set the texture memory budget to 2500 MB in Settings. |
-| Exit code `-1073740791` | The wrong graphics chip is in use, or the card ran out of memory. Set Neon VI to **High performance** in the Windows graphics settings, choose the Series S profile, and set the texture memory budget to 2000 MB. |
+| Exit code `-1073740791` | The wrong graphics chip is in use, or the card ran out of memory. Set Neon VI to **High performance** in the Windows graphics settings, choose the Series S profile, and set the texture memory budget to 2500 MB. |
 | Exit code `-2147483645`, after the title screen | A game file is missing. Check that `data\ttdb\graphics\ttdb_graphics.ttpf` (34,411,776 bytes) exists in your game folder. |
 | Exit code `-2147483645`, right at the start | The resolution is not one the game accepts. Choose one from the list under Settings, Picture. |
 | The controller does nothing at the start | Wait for the shader build to finish. If it still does nothing, close Steam and DS4Windows so they do not take the controller. |
