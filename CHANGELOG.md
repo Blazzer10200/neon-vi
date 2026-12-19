@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.4.0
+
+- A new look in the game, to match the launcher: the F10 menu, the F9 performance panel, the shader-build card at the top, the pill that fills while you hold View, the tips cards and the trainer's side menu.
+- Trainer: the unlock warning is gone. The first time it opens in a session it copies your saves without asking (the newest five copies are kept); if the copy fails, it stays closed, says why and tries again the next time.
+- The launcher has a new look on every page.
+- Co-op is gone; multiplayer is SixM, on the Multiplayer page. An older install's co-op plugin is switched off at every start.
+- No shader cache rebuild.
+- Tested: every layer automated test (2,307) and every launcher one (154); this layer in a 2-minute session on our PC (RTX 4070 Ti SUPER, 16 GB) at 2560x1440, no error lines.
+- Not tested yet: a long session, an 8 GB card, this version arriving through an update.
+
 ## 3.3.0
 
 - Lamps and muzzle flashes no longer leave hard-edged, grainy boxes of light: the game's point and capsule lights read their lamp shapes the way the console does (from VODKA v0.8.0).

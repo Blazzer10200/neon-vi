@@ -32,7 +32,6 @@
 - [Updates](#updates)
 - [Settings](#settings)
 - [The Neon VI menu](#the-neon-vi-menu) and its [Trainer](#trainer)
-- [Co-op](#co-op)
 - [Keys](#keys)
 - [Troubleshooting](#troubleshooting)
 - [Reporting a bug](#reporting-a-bug)
@@ -51,8 +50,7 @@
   The Play page compares the two for your card.
 - **Controller play.** Xbox and PlayStation controllers work out of the box, and holding View
   (Create, Share) for a second opens the Neon VI menu over the game.
-- **A trainer beside the game.** Story-mode cheats in plain words, locked behind a warning until you
-  unlock them, with your saves copied first.
+- **A trainer beside the game.** Story-mode cheats in plain words, with your saves copied first.
 - **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
   picture and holds a steady frame rate for a stream or a recording.
 - **Bug reports in one click.** Send a report from the launcher or from the in-game menu and get
@@ -96,7 +94,7 @@ The first start builds shaders, about 20 minutes in two parts:
 
 - About 10 minutes before the menu. The controller is held until this part is done, so leave the
   game at its menu until the launcher says it has finished.
-- About 10 more minutes on the loading screen when you start the game for the first time. The bar
+- About 10 more minutes on the loading screen when you start the game for the first time. A card
   at the top of the picture shows the progress.
 
 Later starts skip the build. It runs again after a new graphics driver, and after an update only
@@ -129,7 +127,7 @@ delete that folder by hand if you want it gone.
 ## The Neon VI menu
 
 Hold View (Create on PS5, Share on PS4, Back on other controllers) for one second to open the
-Neon VI menu over the game; a bar at the bottom fills while you hold. Holding it again, or B (○), closes it.
+Neon VI menu over the game; a pill at the bottom of the screen fills while you hold. Holding it again, or B (○), closes it.
 A short press still opens the game's map. While the menu is open the game gets no buttons.
 Holding View + Menu (Create + Options, Share + Options, Back + Start) or LB + RB + View works too,
 and on PlayStation pressing the touchpad counts as Share or Create.
@@ -152,30 +150,15 @@ Settings, Controller tab, shows the buttons too.
 
 Tap View twice quickly, once you are in the world, to open the trainer's own
 menu beside the game at the right. It drives the trainer of [ScriptHook VI](https://github.com/modpapi/scripthook-vi)
-in story mode: player, weapons, vehicle, spawning, teleport, time, weather and world. It starts
-locked behind a warning, because what it changes can stay in your saves and some rows can break
-a mission or crash the game. Holding A (✕) for two seconds on the warning copies your saves to
-`data\7952987A\trainer-backups\` (the newest five copies are kept) and unlocks it; the warning shows once, and later starts copy your saves
-the same way before the trainer opens. It opens on your Favorites (Y adds or removes one, X moves it up); LB and RB go through
+in story mode: player, weapons, vehicle, spawning, teleport, time, weather and world. What it
+changes can stay in your saves and some rows can break a mission or crash the game, so the first
+time it opens in a session it copies your saves to `data\7952987A\trainer-backups\` (the newest
+five copies are kept) before any row works; if the copy fails, it stays closed and says so. It opens on your Favorites (Y adds or removes one, X moves it up); LB and RB go through
 its pages, and B closes it. Rows that cannot be undone ask for a second press. The Game tab's
 **Trainer shortcut** row switches the shortcut off.
 
 To run it, Neon VI puts a `shvi` folder in your game folder at each start: the trainer plugin, its
 table of the game's functions, and two switches.
-
-## Co-op
-
-Play one world with up to three friends, each on their own PC with their own copy of the game. The
-PCs find each other through [Tailscale](https://tailscale.com) (free): install it on every PC and
-sign in to one tailnet. On the launcher's **Co-op** page, one player chooses **Host** and sends
-the invite from that page; each friend chooses **Join** and picks the host's PC from their tailnet
-(or types the address from the invite). Then everyone presses **Play**: the session starts once
-you are in the world.
-
-- Shared: the players themselves, their cars, the clock and the weather (the host's).
-- Not yet: shooting and melee between players.
-- **Ghost test** draws your own movement two seconds late as a second player, to see that co-op
-  works on your PC without a friend.
 
 ## Keys
 
