@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.3.0
+
+- Lamps and muzzle flashes no longer leave hard-edged, grainy boxes of light: the game's point and capsule lights read their lamp shapes the way the console does (from VODKA v0.8.0).
+- New in the F10 menu: Ray Reconstruction on or off, the DLSS preset (M, L, K or J; marked unused while Ray Reconstruction runs), HDR peak brightness, black level and brightness, and at the next start HDR itself and HDR HUD brightness (from VODKA v0.8.1).
+- New in the F10 menu: stick sensitivity (25 to 200 %) and a linear or quadratic curve for each stick, which leave menus and the weapon wheel at the full stick; frame-rate caps of 20 and 120; draw distance, crowd density and traffic density, all changing live; a first-person field of view from 70 to 120 degrees; the aim and speed vignette on or off (at the next start); an optional rain fix for free roam, off unless you turn it on (from VODKA v0.8.1).
+- Sharpening: choose RCAS, CAS or NVIDIA Image Scaling (the default, as before); Far texture sharpness and Color warmth, also on the launcher's Picture page.
+- HDR no longer starts dim: the black level is nudged for one frame once the world is drawn (from VODKA v0.8.1).
+- VODKA's 15 hand-written shaders for the busiest passes: 0.3 to 0.5 ms less card time a frame on our PC.
+- Stability (from VODKA v0.8.1): oversized compute dispatches split in parts; one crash report, not dozens, when the graphics card drops out; the picture always goes to the game's own window; faster cleanup of texture views; memory pages are no longer reused while the game still writes them; controller sticks rest at exactly centre; F10 ignores the controller while the game window is in the background.
+- Launcher: system DLLs load from Windows' own folder only; an options file saved with a byte-order mark is read correctly; automatic settings keep the frame-rate cap between 30 and 60.
+- This update rebuilds the shader cache once. Play asks for it first.
+- Tested: every layer automated test (2,294) and every launcher one (165); a 25-minute session on our PC (RTX 4070 Ti SUPER, 16 GB) at 2560x1440: median 38.1 fps, 9.6 long frames per 10 minutes, no error lines; the light fix in a 6-minute session, no error lines.
+- Not tested yet: the stick, crowd, traffic, field of view, vignette, rain and sharpener settings in play, an 8 GB card, and this version arriving through an update.
+
 ## 3.2.1
 
 - Trainer: tap View twice quickly to open it (a single tap still reaches the game). The world pauses or slows while it is open, as the F10 menu's setting says, and the unlock warning shows only once.
