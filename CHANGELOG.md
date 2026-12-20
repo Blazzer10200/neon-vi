@@ -2,6 +2,13 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.5.1
+
+- The Multiplayer page shows in installed copies: 3.5.0's launcher looked for SixM one folder above where the update puts it, so only Single Player showed.
+- The layer and SixM are 3.5.0's, unchanged. No shader cache rebuild.
+- Tested: every launcher automated test.
+- Not tested yet: multiplayer in the game, and this version arriving through an update.
+
 ## 3.5.0
 
 - Multiplayer is here: the Multiplayer page lists SixM servers (one on your own PC first) and Play joins the one you pick. The launcher brings SixM and its updates; SixM's own updater stays off.
