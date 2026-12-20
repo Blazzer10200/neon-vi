@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.5.0
+
+- Multiplayer is here: the Multiplayer page lists SixM servers (one on your own PC first) and Play joins the one you pick. The launcher brings SixM and its updates; SixM's own updater stays off.
+- SixM has the Neon VI look: notices one at a time at the top, the F8 server browser and SixM's menus in the launcher's colours and type.
+- On servers that run the new SixM resources: a quieter chat, the players list while you hold F3 (or LB + Left) with who is talking, the F3 menu on a tap, and a voice icon above the minimap with the names of nearby talkers. Other servers keep their own pages.
+- Streaming and stability fixes from larp: streaming memory is lent while the game waits on its streaming pause, small streaming categories keep their share when the budget is lowered, a game queue that could wait on itself no longer hangs, and DLSS frame generation restarts after a silent stall and resets after long gaps.
+- No shader cache rebuild.
+- Tested: every layer automated test (2,341), every SixM one (3,512) and every launcher one; SixM's pages checked in a browser.
+- Not tested yet: any of this in the game, multiplayer in a release install, an 8 GB card, and this version arriving through an update.
+
 ## 3.4.0
 
 - A new look in the game, to match the launcher: the F10 menu, the F9 performance panel, the shader-build card at the top, the pill that fills while you hold View, the tips cards and the trainer's side menu.
