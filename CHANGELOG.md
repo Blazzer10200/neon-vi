@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.6.0
+
+- Less flicker on shaded surfaces: the half-resolution sun shadow is rebuilt from four fixed neighbours instead of a pattern that turned every frame, sun-shadow rays take the nearest surface they hit, and reflections on thinly covered glass no longer flash (from two open VODKA changes, #2259 and #574).
+- If shaded walls and balcony undersides still shimmer with DLSS, try DLSS preset J in the F10 menu: on our PC it hid most of it. The default stays M.
+- Shadows and water: lamp shadows are no longer too dark after their blur, shadow rays no longer read a neighbour's unfinished tile, and the underwater light volume keeps its slices (from larp and VODKA).
+- Shader translation fixes from larp: five corrections to how console shaders become PC ones.
+- Streaming and stability, from larp, VODKA and Xiaohu: steadier texture streaming, ray-tracing memory given back sooner, a leak of descriptor heaps closed, and room for 40,000 draw records instead of 20,000 in busy scenes.
+- New and off unless you turn them on: whiter sunlight (F10, Display), a full-detail reflection grid, and two cleanup passes for bounced light (`NEONVI_GI_DESPECKLE`, `NEONVI_GI_HOLE_FILL`).
+- The launcher: the updates panel matches the pages, an update to take is one clear button, Multiplayer has a Jump back in button and says why a server list is empty.
+- SixM: a picked character is found reliably, and an early pick waits instead of being dropped.
+- Shader cache rebuild: yes, once, at the first start after updating (several minutes).
+- Tested: every layer automated test (2,397); this layer in three sessions on our PC (RTX 4070 Ti SUPER, 16 GB) at 2560x1440, 15 minutes in all, no error lines.
+- Not tested yet: a long session, an 8 GB card, multiplayer and the SixM change in the game, the switches that are off, and this version arriving through an update.
+
 ## 3.5.1
 
 - The Multiplayer page shows in installed copies: 3.5.0's launcher looked for SixM one folder above where the update puts it, so only Single Player showed.
