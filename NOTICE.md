@@ -6,11 +6,12 @@ No release contains game files, code or assets.
 | --- | --- | --- | --- |
 | Neon VI Launcher | `NeonVILauncher.exe` | Neon VI | Free to use. Source not published. |
 | Neon VI layer | `bin\neonvi.exe`, `bin\shader-replace\` | Neon VI, and the larp, VIctory and Darner contributors | GPL-3.0-or-later (its text is `LICENSE-GPL-3.0.txt` beside the launcher). The source is `NeonVI-<version>-layer-source.zip` on the same release. Built in: D3D12 Memory Allocator (Advanced Micro Devices, Inc., MIT) and NVIDIA Image Scaling (NVIDIA Corporation, MIT), their texts in `THIRD-PARTY-LICENSES.txt`. |
-| Geist and Geist Mono | built into `NeonVILauncher.exe` | Vercel and The Geist Project Authors | SIL Open Font License 1.1, its text in `THIRD-PARTY-LICENSES.txt`. |
-| NVIDIA DLSS | `bin\dlss\nvngx_dlss.dll`, `bin\dlss\nvngx_dlssg.dll` | NVIDIA Corporation | NVIDIA DLSS SDK license. |
+| Geist and Geist Mono | built into `NeonVILauncher.exe` and `multiplayer\sixm\sixm.dll` | Vercel and The Geist Project Authors | SIL Open Font License 1.1, its text in `THIRD-PARTY-LICENSES.txt` and, for SixM, `multiplayer\sixm\OFL-Geist.txt`. |
+| NVIDIA DLSS | `bin\dlss\nvngx_dlss.dll`, `bin\dlss\nvngx_dlssd.dll` (Ray Reconstruction), `bin\dlss\nvngx_dlssg.dll` | NVIDIA Corporation | NVIDIA DLSS SDK license. |
 | AMD FidelityFX | `bin\fsr\amd_fidelityfx_*.dll` | Advanced Micro Devices, Inc. | MIT (FidelityFX SDK v2.4.0), its text in `THIRD-PARTY-LICENSES.txt`. |
 | DirectX 12 Agility SDK | `bin\D3D12\D3D12Core.dll`, `bin\D3D12\d3d12SDKLayers.dll` | Microsoft Corporation | Microsoft DirectX 12 Agility SDK license (package `Microsoft.Direct3D.D3D12` 1.620.2), unchanged. Its terms are in `THIRD-PARTY-LICENSES.txt` and apply to your use of these two files. |
 | ScriptHook VI | `shvi\shvi_core.dll`, `shvi\game\plugins\neonvi_trainer.asi` (with Neon VI's bridge) | The ScriptHook VI contributors, and Neon VI | GPL-3.0-or-later. The source is `NeonVI-<version>-scripthook-source.zip` (ScriptHook VI) and the layer source zip (the bridge, `mods\trainer`) on the same release. `shvi_core.dll` has MinHook (BSD-2-Clause) and Dear ImGui (MIT) built in, their texts in `THIRD-PARTY-LICENSES.txt`. |
+| SixM (multiplayer) | `multiplayer\sixm_host.dll`, `multiplayer\sixm\sixm.dll` | Neon VI, from [FasterMP](https://github.com/traidy2222/FasterMP) | GPL-3.0-or-later. The source is `NeonVI-<version>-sixm-source.zip` on the same release. |
 | GTA VI NativeDB | `shvi\game\natives\1794606036.json` | GTA VI NativeDB from [ScriptHook VI](https://github.com/modpapi/scripthook-vi) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Unchanged. |
 | SDL 3 | `bin\SDL3.dll` | Sam Lantinga and the SDL contributors | zlib. |
 | Velopack | `Update.exe` and the installer | The Velopack contributors | MIT, its text in `THIRD-PARTY-LICENSES.txt`. |

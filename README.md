@@ -61,7 +61,7 @@
 | | |
 | --- | --- |
 | **System** | Windows, 64-bit |
-| **Graphics card** | DirectX 12 Ultimate: hardware ray tracing and Shader Model 6.6. GTX 10-series and GTX 16-series cards are not supported. |
+| **Graphics card** | DirectX 12 Ultimate: hardware ray tracing, mesh shaders and Shader Model 6.6. GTX 10-series cards, some GTX 16-series cards and the Radeon RX 5000 series and older are not supported. |
 | **Memory** | Tested on a PC with 32 GB, where the game holds about 24 GB while playing. With little memory free the game stutters badly; restarting the PC or closing other programs before playing helps. 16 GB has not been tested. Windows' page file must be large enough: the Play page says when it is not, and its **Set** button fixes it. |
 | **Game** | Your own unpacked game folder: `game_scarlett_master.exe` beside its `.rpf` archives, with `data\ttdb\graphics\ttdb_graphics.ttpf` present. Tested with game version 1.0.2.1. |
 | **Controller** | Xbox or PlayStation. Keyboard and mouse do not control the game. |
@@ -121,8 +121,9 @@ it in the background, and **Restart now** installs it.
 | **Storage** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. Logs, save backups and the launcher's update package, with their sizes. |
 
 To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
-saves, shader cache and logs. In your game folder it leaves the `shvi` folder the trainer uses;
-delete that folder by hand if you want it gone.
+saves, shader cache and logs; a copy of the saves goes to `Documents\Neon VI saves` first. In your
+game folder it leaves the `shvi` folder the trainer uses; delete that folder by hand if you want
+it gone.
 
 ## The Neon VI menu
 
@@ -176,7 +177,7 @@ The launcher's error screen shows the exit code.
 
 | What you see | Cause and fix |
 | --- | --- |
-| Exit code `78`, right at the start | The graphics card has no DirectX ray tracing. Neon VI cannot run on it. |
+| Exit code `78`, right at the start | The graphics card has no DirectX ray tracing or mesh shaders. Neon VI cannot run on it. |
 | Exit code `-2005270523`, after the loading screen | The graphics card stopped answering. On NVIDIA, apply the graphics card fix from setup. On an 8 to 12 GB card, choose the Series S profile and set the texture memory budget to 2500 MB in Settings. |
 | Exit code `-1073740791` | The wrong graphics chip is in use, or the card ran out of memory. Set Neon VI to **High performance** in the Windows graphics settings, choose the Series S profile, and set the texture memory budget to 2500 MB. |
 | Exit code `-2147483645`, after the title screen | A game file is missing. Check that `data\ttdb\graphics\ttdb_graphics.ttpf` (34,411,776 bytes) exists in your game folder. |
@@ -212,7 +213,7 @@ you to the `logs` folder inside the install folder. Next to it:
 
 | Folder or file | What it is |
 | --- | --- |
-| `current\` | The program. Every update replaces it. |
+| `current\` | The program, with the layer in `bin\` and SixM, the multiplayer mod, in `multiplayer\`. Every update replaces it. |
 | `data\` | Your picture settings and saves. |
 | `cache\` | The built shaders. Deleting it makes the next start build them again. |
 | `logs\` | The logs of the last three starts, `health.csv` of the last start, and reports you made. |
@@ -232,5 +233,8 @@ contributors, and on [Darner](https://github.com/tyr0nsur/Darner) and its contri
 The trainer is [ScriptHook VI](https://github.com/modpapi/scripthook-vi) by its contributors
 (GPL-3.0-or-later), with Neon VI's bridge to the menu. Every release carries the source of the
 ScriptHook VI commit it ships, as `NeonVI-<version>-scripthook-source.zip`.
+
+Multiplayer is SixM, from [FasterMP](https://github.com/traidy2222/FasterMP) (GPL-3.0-or-later). Every
+release carries the source it was built from, as `NeonVI-<version>-sixm-source.zip`.
 
 [NOTICE.md](NOTICE.md) lists everything a release contains, with its owner and license.

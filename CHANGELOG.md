@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.7.0
+
+- AMD Radeon cards, first support: the game no longer goes down when the Radeon driver's shader compiler crashes on a pipeline (that pipeline is left out and noted in the log), two shader translation fixes are on by default there, and the copy queue and view heaps are set up the way the Radeon driver needs. We have no Radeon card: nothing of this has run on one yet, so please send a report from the launcher after your first session.
+- The F10 menu and the launcher know your card. On a card that is not NVIDIA, the NVIDIA-only rows are gone, DLSS entries say "Needs an NVIDIA card", and a DLSS setting kept from before runs as FSR instead of dropping to the game's own upscaler. FSR's frame generation goes up to 2x; the launcher says so.
+- Five ports from the Tequila and Whiskey forks, on by default: a cheaper wait on the graphics queue, texture trimming and compaction on a thread of their own, helper threads kept for the whole run, and DLSS and Ray Reconstruction reading inputs cleaned of broken values. Each has a switch to turn it off (`docs/environment-variables.md` in the source).
+- Disk space: compiled pipelines left behind by earlier versions are removed once they have gone unused for two weeks. One cache here held 14.4 GB of them for 84,407 pipelines in use. Nothing to do: the space comes back by itself from two weeks after this update.
+- Problem reports sent between December 14 and 20 were refused by our server and never arrived. That is fixed: if you sent one in those days, please send it again. A report that cannot be sent is now kept and sent at the next start, and reports name the card and the upscaler that ran.
+- The first start after this update translates the game's shaders again, so it loads longer once.
+- **Never tested**: anything on an AMD or Intel card; the two-week removal of old pipelines (its marking is unit-tested, no cache here is old enough to be swept yet); the report retry outside unit tests; the five ports together for longer than five minutes.
+
 ## 3.6.0
 
 - Less flicker on shaded surfaces: the half-resolution sun shadow is rebuilt from four fixed neighbours instead of a pattern that turned every frame, sun-shadow rays take the nearest surface they hit, and reflections on thinly covered glass no longer flash (from two open VODKA changes, #2259 and #574).
