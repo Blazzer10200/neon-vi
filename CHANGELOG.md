@@ -2,6 +2,17 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.9.0
+
+- Frame generation above 2x now works on RTX 40 cards: at 3x to 6x every made-up frame is shown at its own moment. Before, they all showed the same halfway picture. The higher you go, the more delay you feel on the controls; 2x stays the best place to start.
+- **DLSS 5 (experimental)**: NVIDIA's AI redraws light, skin and materials on the finished picture. Off by default, for RTX cards with driver 610.88 or newer. Install it in the launcher under Settings, Picture (745 MB download), then pick Light, Balanced or Full there or in F10. RTX 20, 30 and 40 cards use a version of NVIDIA's file changed by others; neither file is part of Neon VI.
+- On RTX 40, DLSS 5 pauses itself while frame generation is above 2x, because the two together can freeze the graphics card. After a crash with DLSS 5 on, the next start leaves it off.
+- The game's window uses your monitor's real pixels, so multiplayer menus are sharp when Windows scaling is on.
+- Multiplayer: SixM build 197. The F3 menu shows characters by readable names, picks wait until the last change is done, and Play stays on the Multiplayer page.
+- No shader cache rebuild.
+- Tested: every layer and launcher automated test. Frame generation at 2x, 3x and 4x was tried in the game for a few minutes on our PC (RTX 4070 Ti SUPER, 16 GB) at 2560x1440. DLSS 5 was run on that card outside the game only.
+- **Not tested yet**: DLSS 5 in the game, 5x and 6x in the game, any of this on RTX 20, 30 or 50, an AMD or Intel card, this version's multiplayer, and this version arriving through an update.
+
 ## 3.8.0
 
 - The F10 menu is rebuilt: six tabs (Picture, Smoothness, Screen, Controls, Overlay, Tools) with fewer, merged rows, and the game's own options under Picture, Engine settings.

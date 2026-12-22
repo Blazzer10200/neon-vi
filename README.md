@@ -116,7 +116,7 @@ it in the background, and **Restart now** installs it.
 | Tab | What it holds |
 | --- | --- |
 | **General** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x); in the game the same switches are in the Neon VI menu, Tools tab, and while the clean picture is on, `F9` shows nothing. |
-| **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, texture detail, motion blur and exposure are on the same tab. |
+| **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, texture detail, motion blur and exposure are on the same tab. **DLSS 5** (experimental, RTX cards, off by default) is a 745 MB download you start there; Automatic never turns it on. |
 | **Overlay** | The FPS panel: show it at start or only with `F9`; just the FPS, the basics or everything, or pick each reading (GPU and CPU use, GPU temperature, video memory, RAM and more); a block in a corner or a bar; its size, background, colour and distance from the edge. The same settings are in the Neon VI menu, Overlay tab. |
 | **Controller** | How to open the Neon VI menu in the game on your controller, what each button does in it, and the DualSense trigger switch. |
 | **Storage** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. Logs, save backups and the launcher's update package, with their sizes. |
@@ -218,6 +218,7 @@ you to the `logs` folder inside the install folder. Next to it:
 | `current\` | The program, with the layer in `bin\` and SixM, the multiplayer mod, in `multiplayer\`. Every update replaces it. |
 | `data\` | Your picture settings and saves. |
 | `cache\` | The built shaders. Deleting it makes the next start build them again. |
+| `dlss-nr\` | DLSS 5's file, only if you installed it. Remove it in Settings, Storage. |
 | `logs\` | The logs of the last three starts, `health.csv` of the last start, and reports you made. |
 | `options.ini`, `game-dir.txt` | The launcher's options and the path of your game folder. |
 | `report-id.txt` | A random number that ties your reports together. |
