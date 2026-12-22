@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.8.0
+
+- The F10 menu is rebuilt: six tabs (Picture, Smoothness, Screen, Controls, Overlay, Tools) with fewer, merged rows, and the game's own options under Picture, Engine settings.
+- The F9 FPS panel is drawn anew, as a block in a corner or a bar along an edge. It can now show processor use, RAM and the card's temperature, and it counts only frames that reached the screen.
+- F10's Restart works as it should: the new run waits until the old one has ended and a save in progress may finish, and the launcher keeps its Stop button for the restarted game.
+- Picture, from VODKA: hair no longer flashes grey, car glass shimmers less with Ray Reconstruction, and some textures that were read too coarsely are smooth again.
+- Smoother play, from larp and VODKA: movie, audio and graphics calls hold each other up less, copies use graphics memory that is already there, and a long hitch no longer runs the game out of its frame jobs, which could stop it.
+- Your settings are safer: a settings file that cannot be read at that moment is never written over, and a copy (`.bak`) is kept before the first change of a run. A DLSS preset your driver refuses leaves the one before it in use.
+- Automatic picture settings: on an RTX card they now pick DLSS preset J with Ray Reconstruction off. They also look at the frame rate of your sessions: two slow ones in a row make the upscaler one step lighter, two good ones give it back.
+- First start on a new PC: the Visual C++ files the game needs come with Neon VI, a card that cannot run the game is named, and the error screen has a way back.
+- No shader cache rebuild.
+- Tested: every layer and launcher automated test. The builds leading up to this one were played for about 48 minutes in all on our PC (RTX 4070 Ti SUPER, 16 GB) at 2560x1440.
+- **Not tested yet**: this exact build in the game, the Restart fix outside automated tests, an 8 GB card, an AMD or Intel card, the first start on a PC without the Visual C++ files, multiplayer, and this version arriving through an update.
+
 ## 3.7.0
 
 - AMD Radeon cards, first support: the game no longer goes down when the Radeon driver's shader compiler crashes on a pipeline (that pipeline is left out and noted in the log), two shader translation fixes are on by default there, and the copy queue and view heaps are set up the way the Radeon driver needs. We have no Radeon card: nothing of this has run on one yet, so please send a report from the launcher after your first session.
