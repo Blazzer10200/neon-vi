@@ -2,6 +2,21 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.10.0
+
+- AMD Radeon, first fixes from a player's reports: the shader that crashed the Radeon driver at each start (dust and leaves around trees) is written in a form the driver takes, so that effect should be back. Ray traced shadows and reflections no longer run on data that is not built yet right after loading, the likely cause of the crash when a save opens.
+- AMD Radeon, frame rate: the game hands the card its data in fewer steps, and its big shaders need less room on the card. On processors with 12 threads or more, the game's helper threads wake up sooner. If a session gets worse, put `wake_workers = off` in `options.ini`.
+- Picture, on every card: fewer bright speckles on roads under headlights, lamp shadows without blocky edges, less grain right after you turn, fewer dots in lamp haze, and shadows from lamps that sit where they should.
+- F10, Picture has a new Shade cleanup row (off, light, strong) for grain in shade. It is off by default.
+- Frame generation at 3x to 6x: every made-up frame has its own place between the real ones, for more even motion.
+- PlayStation controllers are read directly, so the game reaches their triggers, light bar, touchpad and haptics.
+- Trainer: add cash, six stars, and a teleport that waits for the ground to load.
+- Launcher: a friend's invite code or address in the search field joins their server. Errors say what to do next, Try again repeats what failed, and the first shader build warns when disk space or memory is low.
+- Multiplayer: chat with All and Near, typing works again after you switch windows, and ten fixes from FasterMP for cars, characters and crashes.
+- **Shader cache rebuild**: the first start after this update builds the game's shaders again. That took about 20 minutes on our PC and can take longer on yours. Let it finish once.
+- Tested: every layer and launcher automated test, and all 19,107 of the game's shaders translated and checked for NVIDIA and AMD cards.
+- **Not tested yet**: this version in the game, any of the AMD work on an AMD card, the new picture fixes by eye, PlayStation controllers on this version, and multiplayer.
+
 ## 3.9.0
 
 - Frame generation above 2x now works on RTX 40 cards: at 3x to 6x every made-up frame is shown at its own moment. Before, they all showed the same halfway picture. The higher you go, the more delay you feel on the controls; 2x stays the best place to start.
