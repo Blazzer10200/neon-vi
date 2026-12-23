@@ -62,7 +62,7 @@
 | --- | --- |
 | **System** | Windows, 64-bit |
 | **Graphics card** | DirectX 12 Ultimate: hardware ray tracing, mesh shaders and Shader Model 6.6. GTX 10-series cards, some GTX 16-series cards and the Radeon RX 5000 series and older are not supported. |
-| **Memory** | Tested on a PC with 32 GB, where the game holds about 24 GB while playing. With little memory free the game stutters badly; restarting the PC or closing other programs before playing helps. 16 GB has not been tested. Windows' page file must be large enough: the Play page says when it is not, and its **Set** button fixes it. |
+| **Memory** | Tested on a PC with 32 GB, where the game holds about 24 GB while playing. With little memory free the game stutters badly; restarting the PC or closing other programs before playing helps. 16 GB has not been tested. Windows' page file must be large enough: the Play page says when it is not, and its **Set page file** button fixes it. |
 | **Game** | Your own unpacked game folder: `game_scarlett_master.exe` beside its `.rpf` archives, with `data\ttdb\graphics\ttdb_graphics.ttpf` present. Tested with game version 1.0.2.1. |
 | **Controller** | Xbox or PlayStation. Keyboard and mouse do not control the game. |
 
@@ -104,7 +104,7 @@ when the release notes say so.
 ## Updates
 
 The launcher looks for a new release by itself and shows it on the Play page. **Download** fetches
-it in the background, and **Restart now** installs it.
+it in the background, and **Restart and update** installs it.
 
 - An update is never installed while the game is running.
 - Your settings, saves, shader cache and logs are kept.
@@ -116,7 +116,7 @@ it in the background, and **Restart now** installs it.
 | Tab | What it holds |
 | --- | --- |
 | **General** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x); in the game the same switches are in the Neon VI menu, Tools tab, and while the clean picture is on, `F9` shows nothing. |
-| **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, texture detail, motion blur and exposure are on the same tab. **DLSS 5** (experimental, RTX cards, off by default) is a 745 MB download you start there; Automatic never turns it on. |
+| **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, texture detail, motion blur and exposure are on the same tab. **DLSS 5** (experimental, RTX cards with driver 610.88 or newer, off by default) is a 745 MB download you start there; Automatic never turns it on, and on RTX 40 it pauses while frame generation is above 2x. |
 | **Overlay** | The FPS panel: show it at start or only with `F9`; just the FPS, the basics or everything, or pick each reading (GPU and CPU use, GPU temperature, video memory, RAM and more); a block in a corner or a bar; its size, background, colour and distance from the edge. The same settings are in the Neon VI menu, Overlay tab. |
 | **Controller** | How to open the Neon VI menu in the game on your controller, what each button does in it, and the DualSense trigger switch. |
 | **Storage** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. Logs, save backups and the launcher's update package, with their sizes. |
@@ -152,7 +152,7 @@ Settings, Controller tab, shows the buttons too.
 ### Trainer
 
 Tap View twice quickly, once you are in the world, to open the trainer's own
-menu beside the game at the right. It drives the trainer of [ScriptHook VI](https://github.com/modpapi/scripthook-vi)
+menu beside the game at the right. It drives the trainer of ScriptHook VI
 in story mode: player, weapons, vehicle, spawning, teleport, time, weather and world. What it
 changes can stay in your saves and some rows can break a mission or crash the game, so the first
 time it opens in a session it copies your saves to `data\7952987A\trainer-backups\` (the newest
@@ -165,12 +165,12 @@ table of the game's functions, and two switches.
 
 ## Keys
 
-The game itself is played with the controller. These keys belong to Neon VI:
+These keys belong to Neon VI:
 
 | Key | What it does |
 | --- | --- |
 | `F10` | Opens the same Neon VI menu, for when a keyboard is at hand. |
-| `F9` | Shows or hides the FPS panel (what it shows and where: Settings > Overlay, or F10 > Overlay). |
+| `F9` (`F7` in multiplayer) | Shows or hides the FPS panel (what it shows and where: Settings > Overlay, or F10 > Overlay). |
 | `Alt+Enter` | Switches between borderless and windowed. |
 
 ## Troubleshooting
@@ -181,7 +181,8 @@ The launcher's error screen shows the exit code.
 | --- | --- |
 | Exit code `78`, right at the start | The graphics card has no DirectX ray tracing or mesh shaders. Neon VI cannot run on it. |
 | Exit code `-2005270523`, after the loading screen | The graphics card stopped answering. On NVIDIA, apply the graphics card fix from setup. On an 8 to 12 GB card, choose the Series S profile and set the texture memory budget to 2500 MB in Settings. |
-| Exit code `-1073740791` | The wrong graphics chip is in use, or the card ran out of memory. Set `bin\neonvi.exe` in the launcher's folder (installed: `%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe`) to **High performance** in the Windows graphics settings, choose the Series S profile, and set the texture memory budget to 2500 MB. |
+| Exit code `79`, right at the start | The graphics driver could not start DirectX 12. Update the graphics driver. |
+| Exit code `-1073740791` | The game stopped itself, and the code alone does not say why: send a report from the launcher, or export the logs. On a PC with two graphics chips the wrong one may be in use: set `bin\neonvi.exe` in the launcher's folder (installed: `%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe`) to **High performance** in the Windows graphics settings, and if it still happens, choose the Series S profile and set the texture memory budget to 2500 MB. |
 | Exit code `-2147483645`, after the title screen | A game file is missing. Check that `data\ttdb\graphics\ttdb_graphics.ttpf` (34,411,776 bytes) exists in your game folder. |
 | Exit code `-2147483645`, right at the start | The resolution is not one the game accepts. Choose one from the list under Settings, Picture. |
 | The controller does nothing at the start | Wait for the shader build to finish. If it still does nothing, close Steam and DS4Windows so they do not take the controller. |
@@ -201,7 +202,7 @@ your last three starts, your Neon VI settings, and a short summary of your PC (W
 processor, graphics card and driver, memory and page file, monitors, and whether programs such as
 OBS or Discord were running). Your Windows user name is taken out. It goes only to the Neon VI
 team, and nothing is sent until you choose Send, unless you allowed **Send crash reports
-automatically** (Play asks once; off until you allow it; Settings, General changes it): then a game
+automatically** (Play asks until you allow it or tick Don't ask again; Settings, General changes it): then a game
 that ends abnormally, not by your pressing Stop, sends one by itself, at most one every 10 minutes
 and five a day.
 
@@ -210,12 +211,12 @@ Without a connection: **Logs**, then **Export logs** makes the same zip;
 
 ## Where your files are
 
-Setup installs Neon VI for your Windows user. **Logs**, then **Open logs folder**, takes
+Setup installs Neon VI for your Windows user. **Logs**, then **Open folder**, takes
 you to the `logs` folder inside the install folder. Next to it:
 
 | Folder or file | What it is |
 | --- | --- |
-| `current\` | The program, with the layer in `bin\` and SixM, the multiplayer mod, in `multiplayer\`. Every update replaces it. |
+| `current\` | The program, with the layer in `bin\`, SixM (the multiplayer mod) in `multiplayer\` and the trainer in `shvi\`. Every update replaces it. |
 | `data\` | Your picture settings and saves. |
 | `cache\` | The built shaders. Deleting it makes the next start build them again. |
 | `dlss-nr\` | DLSS 5's file, only if you installed it. Remove it in Settings, Storage. |
@@ -233,11 +234,12 @@ The layer is a modified version of [larp](https://git.larpcity.xyz/larpcity/larp
 contributors. larp builds on VIctory by Marvisak and
 contributors, and on [Darner](https://github.com/tyr0nsur/Darner) and its contributors.
 
-The trainer is [ScriptHook VI](https://github.com/modpapi/scripthook-vi) by its contributors
-(GPL-3.0-or-later), with Neon VI's bridge to the menu. Every release carries the source of the
+The trainer is ScriptHook VI by its contributors (GPL-3.0-or-later; its repository,
+`github.com/modpapi/scripthook-vi`, went offline in December 2026), with Neon VI's bridge to the
+menu. Its Add cash row follows [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT). Every release carries the source of the
 ScriptHook VI commit it ships, as `NeonVI-<version>-scripthook-source.zip`.
 
-Multiplayer is SixM, from [FasterMP](https://github.com/traidy2222/FasterMP) (GPL-3.0-or-later). Every
+Multiplayer is SixM, from [FasterMP](https://fastermp.app) (GPL-3.0-or-later). Every
 release carries the source it was built from, as `NeonVI-<version>-sixm-source.zip`.
 
 [NOTICE.md](NOTICE.md) lists everything a release contains, with its owner and license.
