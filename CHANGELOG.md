@@ -2,6 +2,19 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.10.1
+
+- AMD Radeon, underwater: the haze in the water is drawn again. The game's two shaders for it did not translate for Radeon cards and were left out, the likely cause of the white starbursts a player saw under water.
+- AMD Radeon: a change of the upscaler or its mode in F10 now takes effect at the next start. Other builds' reports show it could crash the graphics card's driver while playing. F10's Restart brings you back.
+- Crashes: a scene with more objects than the game's list holds no longer crashes it, a few of them are left out for that frame. Two known crashes in the game's mission scripts and character search are caught, and the game goes on. A texture that is not ready no longer crashes it.
+- Picture and loading, on every card: game data read from disk always reaches the graphics card, also while a save loads. Data coming back from the card is read only once it is complete. Objects seen in ray traced reflections no longer take a wrong colour from the data beside theirs.
+- HDR looks at the monitor the game is on, not always the first one.
+- PlayStation controllers: a rumble or trigger command that does not arrive is sent again, so a rumble is not lost and does not get stuck on.
+- When the graphics card stops responding, the report is written in full before the game closes, so reports help more.
+- **Shader cache**: no full rebuild. Only a few water shaders are built again at the first start.
+- Tested: every layer and launcher automated test, and the new graphics card tests on our PC (RTX 4070 Ti SUPER). The two water shaders were loaded the way a Radeon card would, and compiled by the driver of our NVIDIA card.
+- **Not tested yet**: this version in the game, the Radeon changes on a Radeon card, and this version arriving through an update.
+
 ## 3.10.0
 
 - AMD Radeon, first fixes from a player's reports: the shader that crashed the Radeon driver at each start (dust and leaves around trees) is written in a form the driver takes, so that effect should be back. Ray traced shadows and reflections no longer run on data that is not built yet right after loading, the likely cause of the crash when a save opens.
