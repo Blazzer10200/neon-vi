@@ -32,6 +32,7 @@
 - [Updates](#updates)
 - [Settings](#settings)
 - [The Neon VI menu](#the-neon-vi-menu) and its [Trainer](#trainer)
+- [Mouse and keyboard](#mouse-and-keyboard)
 - [Keys](#keys)
 - [Troubleshooting](#troubleshooting)
 - [Reporting a bug](#reporting-a-bug)
@@ -48,8 +49,9 @@
   without editing a file.
 - **Two console profiles.** Series S, recommended on every card: lighter textures, steadier performance. Series X is heavier: full textures and effects, and more card memory.
   The Play page compares the two for your card.
-- **Controller play.** Xbox and PlayStation controllers work out of the box, and holding View
-  (Create, Share) for a second opens the Neon VI menu over the game.
+- **Controller, or mouse and keyboard.** Xbox and PlayStation controllers work out of the box, and
+  so do mouse and keyboard. Holding View (Create, Share) on a controller for a second, or pressing
+  `F10`, opens the Neon VI menu over the game.
 - **A trainer beside the game.** Story-mode cheats in plain words, with your saves copied first.
 - **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
   picture and holds a steady frame rate for a stream or a recording.
@@ -64,7 +66,7 @@
 | **Graphics card** | DirectX 12 Ultimate: hardware ray tracing, mesh shaders and Shader Model 6.6. GTX 10-series cards, some GTX 16-series cards and the Radeon RX 5000 series and older are not supported. |
 | **Memory** | Tested on a PC with 32 GB, where the game holds about 24 GB while playing. With little memory free the game stutters badly; restarting the PC or closing other programs before playing helps. 16 GB has not been tested. Windows' page file must be large enough: the Play page says when it is not, and its **Set page file** button fixes it. |
 | **Game** | Your own unpacked game folder: `game_scarlett_master.exe` beside its `.rpf` archives, with `data\ttdb\graphics\ttdb_graphics.ttpf` present. Tested with game version 1.0.2.1. |
-| **Controller** | Xbox or PlayStation. Keyboard and mouse do not control the game. |
+| **Controls** | An Xbox or PlayStation controller, or mouse and keyboard. |
 
 ## Install
 
@@ -108,6 +110,9 @@ it in the background, and **Restart and update** installs it.
 
 - An update is never installed while the game is running.
 - Your settings, saves, shader cache and logs are kept.
+- Update only from inside the launcher. Do not run a newer Setup over an installed copy: Setup can
+  replace the whole folder, with your settings, shader cache and saves in it. The launcher puts the
+  saves back from its own copies ([Where your files are](#where-your-files-are)).
 - When an update needs a long rebuild of the shaders, **Play** first asks you to do it: the game
   opens, builds them and closes by itself, once.
 
@@ -118,11 +123,13 @@ it in the background, and **Restart and update** installs it.
 | **General** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x); in the game the same switches are in the Neon VI menu, Tools tab, and while the clean picture is on, `F9` shows nothing. |
 | **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, texture detail, motion blur and exposure are on the same tab. **DLSS 5** (experimental, RTX cards with driver 610.88 or newer, off by default) is a 745 MB download you start there; Automatic never turns it on, and on RTX 40 it pauses while frame generation is above 2x. |
 | **Overlay** | The FPS panel: show it at start or only with `F9`; just the FPS, the basics or everything, or pick each reading (GPU and CPU use, GPU temperature, video memory, RAM and more); a block in a corner or a bar; its size, background, colour and distance from the edge. The same settings are in the Neon VI menu, Overlay tab. |
-| **Controller** | How to open the Neon VI menu in the game on your controller, what each button does in it, and the DualSense trigger switch. |
+| **Controls** | **Play with**: Automatic (whichever you use), Controller or Mouse and keyboard; the same choice as in the Neon VI menu, Controls tab. How to open the menu on your controller, what each button does in it, and the DualSense trigger switch. |
 | **Storage** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. Logs, save backups and the launcher's update package, with their sizes. |
 
 To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
-saves, shader cache and logs; a copy of the saves goes to `Documents\Neon VI saves` first. In your
+saves, shader cache and logs; a copy of the saves goes to `Documents\Neon VI saves` first. The launcher's own
+copies in `%LOCALAPPDATA%\NeonVI Save Copies` stay as well, and a new install puts the newest back;
+delete that folder if you want to start over. In your
 game folder it leaves the `shvi` folder the trainer uses; delete that folder by hand if you want
 it gone.
 
@@ -135,7 +142,7 @@ Holding View + Menu (Create + Options, Share + Options, Back + Start) or LB + RB
 and on PlayStation pressing the touchpad counts as Share or Create.
 
 The menu is a panel at the left with the game live beside it, and the world waits while it is open
-(Overlay tab, World while open: paused, slowed or running; never during multiplayer). The D-pad or left stick moves, LB and
+(Overlay tab, World while open: paused, slowed or running; in a game ZexM started it always runs). The D-pad or left stick moves, LB and
 RB (L1 and R1) switch tabs, and A (✕) opens the row's list, even one of two values. Left and right
 never change a row, so a brushed D-pad changes nothing.
 X (□) puts a row back to what it was when you opened the menu; Y (△) shows its old value until your
@@ -147,11 +154,11 @@ The tabs: Picture (quick setup, upscaler, textures, blur, colour; the game's own
 settings), Smoothness (frame generation, Reflex, frame-rate cap, draw distance, city life), Screen
 (resolution, window, HDR, radar, first person), Controls, Overlay (the FPS panel and this menu) and
 Tools (trainer, streamer mode, reports, language, saving and loading your settings). The launcher's
-Settings, Controller tab, shows the buttons too.
+Settings, Controls tab, shows the buttons too.
 
 ### Trainer
 
-Tap View twice quickly, once you are in the world, to open the trainer's own
+Tap View twice quickly, or press `F2`, once you are in the world, to open the trainer's own
 menu beside the game at the right. It drives the trainer of ScriptHook VI
 in story mode: player, weapons, vehicle, spawning, teleport, time, weather and world. What it
 changes can stay in your saves and some rows can break a mission or crash the game, so the first
@@ -163,15 +170,45 @@ its pages, and B closes it. Rows that cannot be undone ask for a second press. T
 To run it, Neon VI puts a `shvi` folder in your game folder at each start: the trainer plugin, its
 table of the game's functions, and two switches.
 
+## Mouse and keyboard
+
+These are the default keys. Change them in the game under the Neon VI menu (`F10`), Controls.
+
+| Action | Default |
+| --- | --- |
+| Move | `W` `A` `S` `D`; hold `G` to walk |
+| Look | Mouse |
+| Shoot, aim | Left button, right button |
+| Run | `Shift` |
+| Jump or climb, handbrake | `Space` |
+| Crouch | `Ctrl` |
+| Melee | `B` |
+| Interact, get in or out of a vehicle | `F` or `E` |
+| Weapon wheel | `Tab` |
+| Cover | `Q` or middle button |
+| Headlights, horn | `H`, `G` |
+| Look behind | `C` |
+| Map (View) | `V` or `M` |
+| D-pad | Arrow keys, or `1` to `4` |
+| Pause menu | `Esc` |
+
 ## Keys
 
 These keys belong to Neon VI:
 
 | Key | What it does |
 | --- | --- |
-| `F10` | Opens the same Neon VI menu, for when a keyboard is at hand. |
-| `F9` (`F7` in multiplayer) | Shows or hides the FPS panel (what it shows and where: Settings > Overlay, or F10 > Overlay). |
+| `F10` | Opens the same Neon VI menu from the keyboard. |
+| `F9` | Shows or hides the FPS panel (what it shows and where: Settings > Overlay, or F10 > Overlay). |
 | `Alt+Enter` | Switches between borderless and windowed. |
+| `F2` | Opens or closes the trainer. Story mode only. |
+| `F6` | Lets the mouse go, or takes it again. `F10` and `Alt+Tab` free it too. |
+| `F5` | Keeps the on-foot keys while you are in a vehicle. |
+| `F8` | Changes how the car camera swings back. In ZexM it opens ZexM's console instead. |
+| `F11` | Makes the keys for the triggers press gradually. |
+| `[` `]` | Mouse speed down and up. |
+
+`F5`, `F6`, `F8`, `F11`, `[` and `]` work while you play with mouse and keyboard.
 
 ## Troubleshooting
 
@@ -216,13 +253,14 @@ you to the `logs` folder inside the install folder. Next to it:
 
 | Folder or file | What it is |
 | --- | --- |
-| `current\` | The program, with the layer in `bin\`, SixM (the multiplayer mod) in `multiplayer\` and the trainer in `shvi\`. Every update replaces it. |
+| `current\` | The program, with the layer in `bin\` and the trainer in `shvi\`. Every update replaces it. |
 | `data\` | Your picture settings and saves. |
 | `cache\` | The built shaders. Deleting it makes the next start build them again. |
 | `dlss-nr\` | DLSS 5's file, only if you installed it. Remove it in Settings, Storage. |
 | `logs\` | The logs of the last three starts, `health.csv` of the last start, and reports you made. |
 | `options.ini`, `game-dir.txt` | The launcher's options and the path of your game folder. |
 | `report-id.txt` | A random number that ties your reports together. |
+| `%LOCALAPPDATA%\NeonVI Save Copies\` | Copies of your saves, outside the install folder: the newest five and the last one of each of the last 14 days you played. Not made by the portable version. |
 | `auto-reports.txt` | The times of automatic crash reports, kept 24 hours for their limit. |
 
 ## Source, license and credits
@@ -239,7 +277,10 @@ The trainer is ScriptHook VI by its contributors (GPL-3.0-or-later; its reposito
 menu. Its Add cash row follows [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT). Every release carries the source of the
 ScriptHook VI commit it ships, as `NeonVI-<version>-scripthook-source.zip`.
 
-Multiplayer is SixM, from [FasterMP](https://fastermp.app) (GPL-3.0-or-later). Every
-release carries the source it was built from, as `NeonVI-<version>-sixm-source.zip`.
+Multiplayer is [ZexM](https://getzexm.com), a launcher of its own by another team. The Multiplayer
+page takes you to its download, or opens it once it is installed; no part of it comes with Neon VI.
+When its setup asks which program starts your game, choose `bin\neonvi.exe` in the `current` folder
+of Neon VI (`%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe`). The game then runs with your Neon VI
+settings, without the trainer. Do not cheat there.
 
 [NOTICE.md](NOTICE.md) lists everything a release contains, with its owner and license.

@@ -2,6 +2,21 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.11.0
+
+- **Multiplayer has moved to ZexM** (getzexm.com), a free launcher by another team with roleplay servers. The Multiplayer page gets it or opens it. Neon VI's own server list, hosting and invite codes are gone. ZexM needs its own account and is still in beta.
+- **Mouse and keyboard play the game**, in the story and in multiplayer, without setting anything: click in the game to start. Other keyboard layouts keep the keys' places. `F6` lets the mouse go. A controller works as before, and you can switch at any time.
+- F10, Controls: the device, mouse and aiming speed, invert, and a Keys page where you change a key by pressing the new one. Buttons shown in the game follow what you play with. The mouse works in the game's menus, and the wheel zooms a scope.
+- **Your saves are safer.** The launcher now keeps copies outside its own folder, at its start and after each game, and puts them back if a new Setup or an uninstall emptied it. This starts with this version: update from inside the launcher, never by running Setup over it.
+- Neon VI works as the program ZexM starts the game with, and keeps your window mode, FPS panel and controller settings there. While the chat, the console or a page is open, the game gets no clicks or movement. The trainer stays off in ZexM.
+- Windows display scaling (125 % and more): the game now uses the screen's real pixels, so ZexM's HUD and pages are no longer blurry.
+- A picture change made in F10 is no longer undone by saving another setting in the launcher while the picture is on Automatic.
+- The mouse and controller fixes also cover smaller faults: rumble stops when the game closes, a double-click no longer confirms Restart or Reset, and F10's Restart is refused in a ZexM game, where it would have left the server.
+- Automatic crash reports made from this version on are dropped, not sent later, once you turn them off. Before a fix runs as administrator, the DLLs beside Neon VI are checked too.
+- **Shader cache**: no rebuild when you come from 3.10.1. ZexM prepares the game again after each Neon VI update, quickly when the shaders did not change.
+- Tested: every automated test of the layer and the launcher, and two ZexM sessions on an earlier build of this version, before mouse and keyboard (RTX 4070 Ti SUPER).
+- **Not tested yet**: this build has not been played, in story mode or in ZexM. That includes mouse and keyboard.
+
 ## 3.10.1
 
 - AMD Radeon, underwater: the haze in the water is drawn again. The game's two shaders for it did not translate for Radeon cards and were left out, the likely cause of the white starbursts a player saw under water.
