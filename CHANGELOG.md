@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.12.0
+
+- **Field of view**: four new settings in F10, Screen, for on foot and driving, in third and in first person. Each goes from 80 to 120 degrees and changes at once. A scope keeps its zoom, and cutscenes keep the game's own view. Your first-person setting from before is carried over to the closest choice.
+- **Lamp shadows in rooms**: the likely cause of the blocky lamp shadows a Radeon player reported is fixed. Places where many lamps overlap no longer turn into dark boxes, and shadows from lamps are written the way the game's lighting reads them.
+- Picture, on every card: less standing grain in reflections, and bounced light at the Low setting keeps its history instead of starting over each frame. Sun shadows on hair, fences and palms are steadier.
+- NVIDIA: fewer bright specks on roads under headlights, on many more road types than before. DLSS samples the picture at more positions, for a steadier image, and frame generation starts clean after a load or a hitch.
+- AMD Radeon: less graphics memory used for the game's volumes, and a fix meant to keep the graphics driver from reading the wrong texture. A crash fix for RX 6000 cards in cutscenes and damage effects.
+- Crashes and freezes: jobs for objects that are already gone, reads of missing data in the game's scripts, full texture lists and a hang while waiting are caught, and the game goes on. A setting that rebuilds the picture waits until the game can take it.
+- PCs with less than 22 GB of memory: game files on an SSD are read without filling Windows' file cache, for fewer stutters.
+- Most of these fixes come from the larp project.
+- **Shader cache rebuild**: the first start after this update builds the game's shaders again. That took about 20 minutes on our PC, and 48 minutes on a player's Radeon PC. Let it finish once.
+- Tested: every automated test of the layer and the launcher, and all 25,889 of the game's shaders translated with the old and the new version for NVIDIA and AMD cards. No shader stopped working in that check.
+- **Not tested yet**: this version has not been played: not the field of view settings, not the picture and crash fixes, and nothing on an AMD card. At a wide view, on-screen markers and the phone's camera may look off. If something is worse than before, please send a report.
+
 ## 3.11.0
 
 - **Multiplayer has moved to ZexM** (getzexm.com), a free launcher by another team with roleplay servers. The Multiplayer page gets it or opens it. Neon VI's own server list, hosting and invite codes are gone. ZexM needs its own account and is still in beta.

@@ -152,7 +152,7 @@ tab, Menu sounds: soft, full or off).
 
 The tabs: Picture (quick setup, upscaler, textures, blur, colour; the game's own options under Engine
 settings), Smoothness (frame generation, Reflex, frame-rate cap, draw distance, city life), Screen
-(resolution, window, HDR, radar, first person), Controls, Overlay (the FPS panel and this menu) and
+(resolution, window, HDR, radar, field of view, first person), Controls, Overlay (the FPS panel and this menu) and
 Tools (trainer, streamer mode, reports, language, saving and loading your settings). The launcher's
 Settings, Controls tab, shows the buttons too.
 
