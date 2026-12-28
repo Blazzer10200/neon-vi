@@ -187,10 +187,13 @@ These are the default keys. Change them in the game under the Neon VI menu (`F10
 | Weapon wheel | `Tab` |
 | Cover | `Q` or middle button |
 | Headlights, horn | `H`, `G` |
+| Focus | `Caps Lock` |
 | Look behind | `C` |
 | Map (View) | `V` or `M` |
 | D-pad | Arrow keys, or `1` to `4` |
-| Pause menu | `Esc` |
+| Pause menu | `Esc` or `P` |
+| Right stick with the mouse | Hold `Alt` |
+| Locks and puzzles | Hold `Mouse 4` or `Mouse 5` and move the mouse |
 
 ## Keys
 

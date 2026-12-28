@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.12.2
+
+- **AMD Radeon, blocks in sunlight and around lamps**: four likely causes of the square blocks a Radeon player sees are fixed. Each one is a fault that players of related projects had on their own Radeon cards. We have none, so this is **not confirmed yet**.
+- Still blocks on a Radeon? Please send a report from F10, Tools, while you see them, and say which light it is.
+- AMD Radeon RX 7000: people no longer lose their body in reflections (from the larp project).
+- **Cards with 14 GB or more**: memory that large models leave behind is given back, up to 2 GB. Cards up to 16 GB also pack small copies tighter.
+- Textures that got no memory for their first copy no longer show garbage, and three rare crash causes are closed (from the larp project).
+- Pictures larger than 3152 × 1774: rays in reflections read the right record.
+- **Launcher, controller**: B leaves every question and the error screen, and left and right change the frame cap and the texture budget.
+- Launcher: lists in Settings open whole, a refused update says why, and it rests while you do not look at it.
+- Automatic settings: a frame rate you capped yourself no longer counts as a slow PC. Reports no longer name your headphones.
+- **First start**: the game's shaders are translated again, so it loads longer once. The graphics driver's finished shaders are kept, except the changed ones.
+- **Not tested yet**: this version has not been played, and nothing in it has run on an AMD card.
+
 ## 3.12.1
 
 - **Textures that stay blurry while you drive**: the oldest waiting textures are now loaded first. Before, newer ones could go ahead of them and hold up all the rest. From the larp project, which measured about 30% less late texture detail on an RTX 3070, in the city and on the highway.
