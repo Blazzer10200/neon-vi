@@ -2,6 +2,16 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.12.1
+
+- **Textures that stay blurry while you drive**: the oldest waiting textures are now loaded first. Before, newer ones could go ahead of them and hold up all the rest. From the larp project, which measured about 30% less late texture detail on an RTX 3070, in the city and on the highway.
+- **AMD Radeon on processors with fewer than 24 threads**: the game's waits no longer keep the processor busy. On a player's 8-core PC, processor use at the same frame rate had gone up by 11 to 12 points since 3.10.0, and this is the likely cause. `wake_workers = on` in `options.ini` turns it back on.
+- **Reports after rough sessions**: if you allow it, the launcher now sends a report by itself after a session with a low frame rate, many long freezes or too little card memory, at most one a day. Play asks first, also if you already allowed crash reports. Settings, General changes it.
+- Low frame rate on a Radeon? Check the console profile on the Play page: Series S is the lighter one and the one we recommend.
+- No shader cache rebuild with this update, if 3.12.0 has already built it.
+- Tested: every automated test of the layer and the launcher.
+- **Not tested yet**: this version has not been played, nothing in it has been measured on an AMD card, and no report of a rough session has gone out from a real one.
+
 ## 3.12.0
 
 - **Field of view**: four new settings in F10, Screen, for on foot and driving, in third and in first person. Each goes from 80 to 120 degrees and changes at once. A scope keeps its zoom, and cutscenes keep the game's own view. Your first-person setting from before is carried over to the closest choice.

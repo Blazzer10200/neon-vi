@@ -238,10 +238,11 @@ You get a number like `NV-AB12CD`: pass it on with what you did and saw. A repor
 your last three starts, your Neon VI settings, and a short summary of your PC (Windows version,
 processor, graphics card and driver, memory and page file, monitors, and whether programs such as
 OBS or Discord were running). Your Windows user name is taken out. It goes only to the Neon VI
-team, and nothing is sent until you choose Send, unless you allowed **Send crash reports
-automatically** (Play asks until you allow it or tick Don't ask again; Settings, General changes it): then a game
-that ends abnormally, not by your pressing Stop, sends one by itself, at most one every 10 minutes
-and five a day.
+team, and nothing is sent until you choose Send, unless you allowed **Send reports automatically**
+(Play asks until you allow it or tick Don't ask again; Settings, General changes it). Then a crash
+sends one by itself, at most one every 10 minutes and five a day, and so does a session that ran
+badly (a low frame rate, many long freezes or too little card memory), at most one a day. Settings
+can keep it to crashes only.
 
 Without a connection: **Logs**, then **Export logs** makes the same zip;
 [open an issue](https://github.com/Blazzer10200/neon-vi/issues/new/choose) and attach it.
@@ -261,7 +262,7 @@ you to the `logs` folder inside the install folder. Next to it:
 | `options.ini`, `game-dir.txt` | The launcher's options and the path of your game folder. |
 | `report-id.txt` | A random number that ties your reports together. |
 | `%LOCALAPPDATA%\NeonVI Save Copies\` | Copies of your saves, outside the install folder: the newest five and the last one of each of the last 14 days you played. Not made by the portable version. |
-| `auto-reports.txt` | The times of automatic crash reports, kept 24 hours for their limit. |
+| `auto-reports.txt` | The times of automatic reports, kept 24 hours for their limits. |
 
 ## Source, license and credits
 
