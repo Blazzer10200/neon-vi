@@ -281,7 +281,7 @@ contributors, and on [Darner](https://github.com/tyr0nsur/Darner) and its contri
 
 The trainer is ScriptHook VI by its contributors (GPL-3.0-or-later; its repository,
 `github.com/modpapi/scripthook-vi`, went offline in December 2026), with Neon VI's bridge to the
-menu. Its Add cash row follows [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT). Every release carries the source of the
+menu. Its Add cash, Super jump, Vehicle jump and Auto Drive rows follow [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT). Every release carries the source of the
 ScriptHook VI commit it ships, as `NeonVI-<version>-scripthook-source.zip`.
 
 Multiplayer is [ZexM](https://getzexm.com), a launcher of its own by another team. The Multiplayer

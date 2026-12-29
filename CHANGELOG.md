@@ -2,6 +2,21 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.14.0
+
+- **Trainer, Auto Drive to the waypoint** (Vehicles): your car drives there by itself. Calm obeys traffic; Fast and Reckless do not. Steer, accelerate or brake to take over.
+- **Trainer, Super jump** (Player): while it is on, every jump goes as high as you choose, 2 to 40 metres, and the landing should not hurt. The old row of that name is now called Launch upwards.
+- **Trainer, Vehicle jump** (Vehicles): while it is on, the horn makes the vehicle you drive hop, 1 to 10 metres.
+- **Trainer, No-clip** (Teleport): fly through walls where you look, on foot or in a vehicle. Land before you switch it off.
+- The trainer now says in the corner of the game why a row did nothing, for example when no waypoint is set. Before, those messages were never shown.
+- Auto Drive, Super jump and Vehicle jump follow Kerosene, the open source trainer by ACDevkit on GitHub (MIT). Thank you!
+- **Teleport and Repair in a car**: two crash reports ended right after one of them. Both now wait up to three seconds until the game has finished its work on the car and everyone in it. This is the **likely** cause, not a proven one.
+- **Launcher updates**: a download whose server stops answering is given up after a minute, and "Try again" works at once. Before, it could stay at "downloading" until you restarted the launcher.
+- One more guard for a crash while the game starts.
+- No shader cache rebuild with this update, if 3.13.0 has already built it.
+- Tested: every automated test of the layer and the launcher, and the trainer in a simulator.
+- **Not tested yet**: this version has not been played, so none of the new trainer rows has been seen in the game.
+
 ## 3.13.0
 
 - **Library, a new page in the launcher**: your save copies (put one back, or import a save), your mods (order, on and off), your trophies and your photos.
