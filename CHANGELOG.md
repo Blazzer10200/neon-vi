@@ -2,6 +2,21 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.13.0
+
+- **Library, a new page in the launcher**: your save copies (put one back, or import a save), your mods (order, on and off), your trophies and your photos.
+- **The launcher in eleven languages**: German, Spanish, French, Italian, Polish, Brazilian Portuguese, Russian, Turkish, Simplified and Traditional Chinese, and English. It follows the language chosen in F10.
+- **Settings in the launcher**: change every key under Controls, search all tabs, choose HDR, and export or import all F10 settings as one file. The Overlay tab is gone; F10, Overlay sets the FPS panel.
+- **Photos and trophies**: Photo Mode pictures are saved in your Pictures folder, under Neon VI. The game's own trophies are counted, and a notice names each new one.
+- **HDR, white skies and streets**: a peak brightness above what your screen can show turns bright areas plain white. "Default" now gives your screen's own peak again after you have tried another value. If you set a peak yourself and bright places look white, set it back to Default.
+- **Textures**: sharper at flat angles (16x filtering). Far texture sharpness in F10 now has three steps: Off, On (gentler than before) and Full (the old On).
+- **Fewer hitches and crashes**: five changes for smoother play, such as keeping the graphics card awake in menus, and nine new guards for places where the game used to stop itself.
+- **Exposure**: the game's brightness measurement now waits until its counters are empty. In the larp project this ended white flashes on an Intel Arc card.
+- Surround speakers are recognised by their number of channels. Much of this release comes from the Tequila project, which shares its code under the same license.
+- No shader cache rebuild with this update, if 3.12.2 has already built it.
+- Tested: every automated test of the layer and the launcher, and two short sessions in the game on an RTX 4070 Ti SUPER without a crash.
+- **Not tested yet**: the "Default" fix for HDR in the game, taking a photo, earning a trophy, changing the mod order and surround sound in the game, and anything on an AMD or Intel card. The gain in smoothness was not measured.
+
 ## 3.12.2
 
 - **AMD Radeon, blocks in sunlight and around lamps**: four likely causes of the square blocks a Radeon player sees are fixed. Each one is a fault that players of related projects had on their own Radeon cards. We have none, so this is **not confirmed yet**.

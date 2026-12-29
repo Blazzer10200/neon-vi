@@ -53,6 +53,8 @@
   so do mouse and keyboard. Holding View (Create, Share) on a controller for a second, or pressing
   `F10`, opens the Neon VI menu over the game.
 - **A trainer beside the game.** Story-mode cheats in plain words, with your saves copied first.
+- **A library of your own.** Your save copies, mods, trophies and Photo Mode pictures on one page.
+- **Eleven languages.** The launcher follows the language you choose in the Neon VI menu.
 - **Streamer mode.** One switch hides your user name and game folder, keeps the overlay off the
   picture and holds a steady frame rate for a stream or a recording.
 - **Bug reports in one click.** Send a report from the launcher or from the in-game menu and get
@@ -120,11 +122,13 @@ it in the background, and **Restart and update** installs it.
 
 | Tab | What it holds |
 | --- | --- |
-| **General** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x); in the game the same switches are in the Neon VI menu, Tools tab, and while the clean picture is on, `F9` shows nothing. |
-| **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, texture detail, motion blur and exposure are on the same tab. **DLSS 5** (experimental, RTX cards with driver 610.88 or newer, off by default) is a 745 MB download you start there; Automatic never turns it on, and on RTX 40 it pauses while frame generation is above 2x. |
-| **Overlay** | The FPS panel: show it at start or only with `F9`; just the FPS, the basics or everything, or pick each reading (GPU and CPU use, GPU temperature, video memory, RAM and more); a block in a corner or a bar; its size, background, colour and distance from the edge. The same settings are in the Neon VI menu, Overlay tab. |
-| **Controls** | **Play with**: Automatic (whichever you use), Controller or Mouse and keyboard; the same choice as in the Neon VI menu, Controls tab. How to open the menu on your controller, what each button does in it, and the DualSense trigger switch. |
-| **Storage** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. Logs, save backups and the launcher's update package, with their sizes. |
+| **General** | Window mode (borderless or windowed), frame pacing, texture memory budget and shader warm-up. Window mode and the texture budget are the same settings as in the Neon VI menu in the game (F10): a change in either shows in the other. Streamer mode and its three parts: hide personal info, clean picture, steady frames (30 a second, 60 on screen with frame generation 2x); whether the FPS panel shows at the start; and **Export** and **Import**, one file with every setting of the F10 menu. In the game the same switches are in the Neon VI menu, Tools tab, and while the clean picture is on, `F9` shows nothing. |
+| **Picture** | **Automatic** picks the resolution, upscaler (DLSS or FSR), its mode and frame generation for your graphics card and screen before every start, and says why; **Sharper** and **Smoother** move one step either way. Change one of those yourself, here or in F10, and the picture is yours (**Manual**). Language, frame-rate cap, sharpening, NVIDIA Reflex, HDR, texture detail, motion blur and exposure are on the same tab. **DLSS 5** (experimental, RTX cards with driver 610.88 or newer, off by default) is a 745 MB download you start there; Automatic never turns it on, and on RTX 40 it pauses while frame generation is above 2x. |
+| **Controls** | **Play with**: Automatic (whichever you use), Controller or Mouse and keyboard; the same choice as in the Neon VI menu, Controls tab. Every key, to change with a press, and the DualSense trigger switch. |
+| **Storage** | What the shader cache holds on disk. **Rebuild** builds the shaders again in one run that closes by itself, for glitches or new stutter. **Reset** clears the cache, so the next start is a first start. Logs and the launcher's update package, with their sizes. |
+
+**Search** beside the tabs finds a setting on any of them. What the FPS panel shows and how it looks is set in
+the game: Neon VI menu, Overlay tab.
 
 To remove Neon VI, use **Uninstall** on the About page. It removes the program with its settings,
 saves, shader cache and logs; a copy of the saves goes to `Documents\Neon VI saves` first. The launcher's own
@@ -153,8 +157,7 @@ tab, Menu sounds: soft, full or off).
 The tabs: Picture (quick setup, upscaler, textures, blur, colour; the game's own options under Engine
 settings), Smoothness (frame generation, Reflex, frame-rate cap, draw distance, city life), Screen
 (resolution, window, HDR, radar, field of view, first person), Controls, Overlay (the FPS panel and this menu) and
-Tools (trainer, streamer mode, reports, language, saving and loading your settings). The launcher's
-Settings, Controls tab, shows the buttons too.
+Tools (trainer, streamer mode, reports, language, saving and loading your settings).
 
 ### Trainer
 
@@ -172,7 +175,7 @@ table of the game's functions, and two switches.
 
 ## Mouse and keyboard
 
-These are the default keys. Change them in the game under the Neon VI menu (`F10`), Controls.
+These are the default keys. Change them in the launcher under Settings, Controls, or in the game under the Neon VI menu (`F10`), Controls.
 
 | Action | Default |
 | --- | --- |
@@ -202,7 +205,7 @@ These keys belong to Neon VI:
 | Key | What it does |
 | --- | --- |
 | `F10` | Opens the same Neon VI menu from the keyboard. |
-| `F9` | Shows or hides the FPS panel (what it shows and where: Settings > Overlay, or F10 > Overlay). |
+| `F9` | Shows or hides the FPS panel (what it shows and where: F10 > Overlay). |
 | `Alt+Enter` | Switches between borderless and windowed. |
 | `F2` | Opens or closes the trainer. Story mode only. |
 | `F6` | Lets the mouse go, or takes it again. `F10` and `Alt+Tab` free it too. |
