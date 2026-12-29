@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.15.0
+
+- **Sharper far trees**: with DLSS or FSR on, trees in the distance and other flat stand-ins now use a finer picture. New row in F10, Picture: "Far tree sharpness". It is on, and you can switch it while you play to compare.
+- **Processor, three changes to the game's threads**: its busy workers no longer push everything else aside, Windows' boost for threads that wake up stays on, and a worker going to sleep no longer misses a new job. Another project saw a small gain; **we have not measured one**.
+- **Graphics memory**: the data nearly every object needs is now among the last things Windows moves off the card when memory runs short.
+- **Eight new guards for crashes in the game's own code**: menu pages, missing parts of people and objects, objects without a model, scripts that call something that is gone, legs on uneven ground, fast collisions, teleports while the world still fills, and one explosion effect.
+- **AMD Radeon**: memory of ray tracing stays in place while it is in use. In a related project this ended a crash after teleports on an RX 9060 XT. We have no Radeon, so this is **not confirmed here**.
+- AMD Radeon, to try: the Windows environment variable `NEONVI_AMD_SHADOW_TRANSLATION` set to `1` runs the sun's shadows in a form other projects found faster on Radeon cards. It is off, because shadows can look less steady with it.
+- Each change can be switched off by an environment variable of its own. The list is `docs/environment-variables.md` in the layer's source zip of this release.
+- Much of this comes from other open source projects under the same license: PengVIn, Suspect, Darner, Mandy, VCRR and vodka-continued. Thank you!
+- No shader cache rebuild with this update, if 3.12.2 or later has already built it.
+- Tested: every automated test of the layer and the launcher, and a second review of every change.
+- **Not tested yet**: this version has not been played. If something looks or runs worse than in 3.14.0, please send a report from F10, Tools.
+
 ## 3.14.0
 
 - **Trainer, Auto Drive to the waypoint** (Vehicles): your car drives there by itself. Calm obeys traffic; Fast and Reckless do not. Steer, accelerate or brake to take over.
