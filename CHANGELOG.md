@@ -2,6 +2,18 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.16.0
+
+- **Less grain, sharper picture** on GeForce RTX 40 and 50 cards with 16 GB or more: the automatic settings now turn Ray Reconstruction on and add a little sharpening. On our card, flicker in shade fell to about a third, for 1 to 3 fps.
+- **Your own settings stay yours**: if you set the picture yourself (Manual), nothing changes. To get the new picture, choose Automatic on the Picture page of the settings.
+- **Setup recommends Series X on those cards**: full textures, shadows and hair, at a lower frame rate. Series S stays the recommendation on every other card. The profile you play with now is not changed.
+- **Three of the game's shaders are replaced by leaner ones**: fog, lamp light in fog, and the measuring of brightness. They come from the open source project Tequila (GPL-3.0). We have not measured how much they gain here.
+- **Trainer, Teleport**: a teleport now also waits for the characters' animations. This is aimed at a crash that players reported, and is not confirmed yet.
+- To try: the Windows environment variable `NEONVI_BY_HAND_SORTS` set to `1` turns on faster sorting of the objects' pieces, from the open source project Coroq. It is off because nobody has played with it yet.
+- Shader cache: no full rebuild if you come from 3.12.2 or later. Only the three replaced shaders are built again at the first start.
+- Tested: 18 minutes in the game on our PC (RTX 4070 Ti SUPER, Series X) without a crash, and every automated test of the layer and the launcher.
+- **Not tested yet**: the new picture settings at night, on car glass and while driving; the new teleport wait; and any graphics card but ours. If something looks wrong, please send a report from F10, Tools.
+
 ## 3.15.0
 
 - **Sharper far trees**: with DLSS or FSR on, trees in the distance and other flat stand-ins now use a finer picture. New row in F10, Picture: "Far tree sharpness". It is on, and you can switch it while you play to compare.

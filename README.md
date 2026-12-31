@@ -47,7 +47,7 @@
   size, downloads in the background, and installs on a restart.
 - **Picture settings in one place.** Resolution, DLSS or FSR upscaling, frame generation and more,
   without editing a file.
-- **Two console profiles.** Series S, recommended on every card: lighter textures, steadier performance. Series X is heavier: full textures and effects, and more card memory.
+- **Two console profiles.** Series S: lighter textures, steadier performance. Series X, recommended on RTX 40 and 50 cards with 16 GB or more: full textures and effects, and more card memory.
   The Play page compares the two for your card.
 - **Controller, or mouse and keyboard.** Xbox and PlayStation controllers work out of the box, and
   so do mouse and keyboard. Holding View (Create, Share) on a controller for a second, or pressing
@@ -90,7 +90,7 @@ The launcher walks you through three steps:
    administrator rights). On a PC with two graphics chips, choose **Open graphics settings** and
    set `bin\neonvi.exe` in the launcher's folder (installed:
    `%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe`) to **High performance**.
-3. **Pick a console profile.** Series S is recommended on every card; Series X is heavier.
+3. **Pick a console profile.** Setup marks the one recommended for your card.
 
 Then press **Play**. The launcher sets the picture for your screen and graphics card; you can
 change it under Settings, Picture.
