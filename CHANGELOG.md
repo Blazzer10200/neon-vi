@@ -2,6 +2,19 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.17.0
+
+- **Far fewer white dots in reflections.** Walls, floors and other half-glossy surfaces showed fine white dots that crawled and shimmered, on every card and with every setting. On the gym wall we measured, about 300 dots became about 30.
+- The two causes, found by recording each step of the picture: the reflection filter found no light for some pixels, and the step that blends frames threw good light away in whole patches. Both are repaired.
+- **Not completely gone**: where a reflection really changes, for example when somebody walks past, a small patch can still sparkle for a moment.
+- **Less grain where something has just moved away**, such as behind a car or at a runner's feet: glossy light there now starts from its surroundings. This part can be switched off with the Windows environment variable `NEONVI_GI_NEARBY_GLOSS` set to `0`.
+- **FasterMP accepts Neon VI.** It said "No runner" and refused. Now: start the game once from Neon VI, then in FasterMP's Settings press Choose file, pick `NeonVI\current\bin\neonvi.exe`, and press Play there.
+- In a FasterMP game your picture settings and controls come along and your story saves stay untouched. Your own mods and the trainer stay out, and the FPS panel is on F7, because F9 opens FasterMP's console.
+- Frame rate: we saw no loss at that wall (about 31 frames per second before, 30 to 33 after). These were separate runs, not an exact comparison.
+- Shader cache: no full rebuild if you come from 3.12.2 or later. Only the few changed shaders are built again at the first start.
+- Tested: the two reflection repairs in the game on our PC (RTX 4070 Ti SUPER, Ray Reconstruction on), and every automated test of the layer and the launcher.
+- **Not tested yet**: joining a FasterMP server with this version, wet roads and cars at night, long drives, and any graphics card but ours. If reflections look smeared or lag behind, please send a report from F10, Tools.
+
 ## 3.16.0
 
 - **Less grain, sharper picture** on GeForce RTX 40 and 50 cards with 16 GB or more: the automatic settings now turn Ray Reconstruction on and add a little sharpening. On our card, flicker in shade fell to about a third, for 1 to 3 fps.
