@@ -182,12 +182,14 @@ These are the default keys. Change them in the launcher under Settings, Controls
 | Move | `W` `A` `S` `D`; hold `G` to walk |
 | Look | Mouse |
 | Shoot, aim | Left button, right button |
+| Reload | `R` |
 | Run | `Shift` |
 | Jump or climb, handbrake | `Space` |
 | Crouch | `Ctrl` |
 | Melee | `B` |
 | Interact, get in or out of a vehicle | `F` or `E` |
 | Weapon wheel | `Tab` |
+| Scroll the phone's lists | Mouse wheel |
 | Cover | `Q` or middle button |
 | Headlights, horn | `H`, `G` |
 | Focus | `Caps Lock` |
@@ -196,7 +198,7 @@ These are the default keys. Change them in the launcher under Settings, Controls
 | D-pad | Arrow keys, or `1` to `4` |
 | Pause menu | `Esc` or `P` |
 | Right stick with the mouse | Hold `Alt` |
-| Locks and puzzles | Hold `Mouse 4` or `Mouse 5` and move the mouse |
+| Locks and puzzles | Mouse; if it does not respond, hold `Mouse 4` or `Mouse 5` too |
 
 ## Keys
 
@@ -284,10 +286,11 @@ The trainer is ScriptHook VI by its contributors (GPL-3.0-or-later; its reposito
 menu. Its Add cash, Super jump, Vehicle jump and Auto Drive rows follow [Kerosene](https://github.com/ACDevkit/Kerosene) (MIT). Every release carries the source of the
 ScriptHook VI commit it ships, as `NeonVI-<version>-scripthook-source.zip`.
 
-Multiplayer is [ZexM](https://getzexm.com), a launcher of its own by another team. The Multiplayer
-page takes you to its download, or opens it once it is installed; no part of it comes with Neon VI.
-When its setup asks which program starts your game, choose `bin\neonvi.exe` in the `current` folder
-of Neon VI (`%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe`). The game then runs with your Neon VI
-settings, without the trainer. Do not cheat there.
+Multiplayer is [ZexM](https://getzexm.com) or [FasterMP](https://fastermp.app), launchers of their
+own by other teams. The Multiplayer page takes you to their downloads, and opens ZexM once it is
+installed; no part of either comes with Neon VI. Start the game once from Neon VI first. When ZexM
+asks which program starts your game, or under Settings, Choose file in FasterMP, pick
+`%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe` (the page's Copy its path button has it). The game then
+runs without the trainer and your own mods. Do not cheat there.
 
 [NOTICE.md](NOTICE.md) lists everything a release contains, with its owner and license.

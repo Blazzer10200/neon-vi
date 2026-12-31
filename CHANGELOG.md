@@ -2,6 +2,23 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.18.0
+
+- **All shaders are built again once.** The launcher asks for it before you play; how long it takes depends on your processor.
+- **Mouse and keyboard**: R reloads (it was Ctrl alone), the mouse works where the game locks the camera, as in minigames, the wheel scrolls the phone's lists, and map markers land where you click, on ultrawide screens too. Keys you changed stay yours.
+- **F10, Controls, new and off**: Toggle aim, Gentle gas and brake, Separate mouse reading and Fly with the mouse. Nitro can have a key of its own. The car camera waits while you look around with the mouse, if you have no setting of your own for it.
+- **A controller that lies on the desk stays quiet** while you play with mouse and keyboard, and vibrates again when you pick it up.
+- **Fast turns should look cleaner**: in a quick turn the game told DLSS and frame generation too small a movement, so your character could be drawn apart. It looked right in a short test in the game.
+- **DLSS 5 (experimental)**: dark areas in HDR no longer turn grey, new rows Look, Strength and Model (F10, Picture, Fine tuning), no long stop when it is turned on, and it runs above 2x frame generation. If the game freezes, set frame generation to 2x.
+- **Picture repairs**: black points on the sun, dark trails behind cars, broken power cables, steps on skin where clothes begin, squares in reflections and road markings, two see-through kitchen props, and fires left behind where an object had moved.
+- **Frame rate**: many shaders are translated more tightly and twenty heavy fog and light programs are written by hand. An open F10 menu should cost far fewer frames. We have not measured the gain in the game.
+- **Fewer crashes and freezes**: more than a dozen new guards for faults in the game's own code. Closing the window waits up to 10 seconds for a save, and saves no longer fail early at a high frame rate.
+- **Multiplayer page**: ZexM and FasterMP side by side, with a button that copies the path of the program both ask for. On their servers your own mods stay out, and a notice in the game says when FasterMP did not load.
+- Tested: every automated test, and short sessions in the game on an RTX 4070 Ti SUPER, DLSS 5 with 4x frame generation, with a build that lacked only the last multiplayer changes and a fix to the reset of the controls.
+- **Not tested yet**: long sessions, most of the picture repairs one by one, joining a multiplayer server, and any graphics card but ours. AMD RX 9000: grey weapon wraps should be right again. If something feels wrong, please send a report from F10, Tools.
+
+Much of this comes from other open source projects under the same license: Mandy, Coroq, Tequila, Darner, VODKA, Vodka Continued, VCRR, Bogdy's engine and larp. Thank you!
+
 ## 3.17.0
 
 - **Far fewer white dots in reflections.** Walls, floors and other half-glossy surfaces showed fine white dots that crawled and shimmered, on every card and with every setting. On the gym wall we measured, about 300 dots became about 30.
