@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.18.1
+
+- **FasterMP starts when the wrong game file is picked.** With `neonvi.exe` saved as the game, its launcher only said "exit code: 1". Neon VI now starts the right game file, and the Multiplayer page shows the setup in three steps, with a button that copies the path of each file.
+- **The mouse pointer works on the game's own menus in FasterMP**, as it does in single player.
+- **Keys FasterMP uses stay out of the game there**: holding left Alt no longer takes the mouse off the camera (right Alt still does), and in the Classic PC keys T opens the chat without the phone.
+- **Keys that switch something now say so on screen**: `F5`, `F6`, `F11`, `[` and `]`. `F11` turns left and right into trigger keys for the safe drill; pressed by accident, it left you unable to turn. It now ends by itself after a second of walking forward.
+- **Cleaner notices in the game**: the dark block and stripes around Neon VI's boxes are gone, and in HDR their shadows and the FPS panel's ground should look as they do without HDR. Notices stand above the map and phone calls; gold means look out, green means all clear.
+- **All of Neon VI's own keys in one list**, with what each one does: Settings, Controls, Shortcuts. Find a setting finds them too.
+- **Easier to find your way in the launcher**: the icons at the top right show their names, and Troubleshooting starts with everyday problems (keys, mouse, low fps, a long first start) before the error codes.
+- **Better reports** when the mouse stops turning the camera or a PS5 controller drops out.
+- No shader rebuild if you come from 3.18.0.
+- Tested: every automated test, and the launcher's new pages in all 11 languages. In the game, 3.18.0 ran on a FasterMP server for 27 minutes on an RTX 4070 Ti SUPER without a crash; that session is where these faults showed.
+- **Not tested yet**: this version's changes in the game, and the safe drill with `F11`.
+
 ## 3.18.0
 
 - **All shaders are built again once.** The launcher asks for it before you play; how long it takes depends on your processor.

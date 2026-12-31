@@ -202,7 +202,7 @@ These are the default keys. Change them in the launcher under Settings, Controls
 
 ## Keys
 
-These keys belong to Neon VI:
+These keys belong to Neon VI (the launcher lists them too, under Settings, Controls, Shortcuts):
 
 | Key | What it does |
 | --- | --- |
@@ -213,7 +213,7 @@ These keys belong to Neon VI:
 | `F6` | Lets the mouse go, or takes it again. `F10` and `Alt+Tab` free it too. |
 | `F5` | Keeps the on-foot keys while you are in a vehicle. |
 | `F8` | Changes how the car camera swings back. In ZexM it opens ZexM's console instead. |
-| `F11` | Makes the keys for the triggers press gradually. |
+| `F11` | Makes the keys for the triggers press gradually, for the safe drill. Press it again, or walk forward for a second, to end it. |
 | `[` `]` | Mouse speed down and up. |
 
 `F5`, `F6`, `F8`, `F11`, `[` and `]` work while you play with mouse and keyboard.
@@ -290,7 +290,8 @@ Multiplayer is [ZexM](https://getzexm.com) or [FasterMP](https://fastermp.app), 
 own by other teams. The Multiplayer page takes you to their downloads, and opens ZexM once it is
 installed; no part of either comes with Neon VI. Start the game once from Neon VI first. When ZexM
 asks which program starts your game, or under Settings, Choose file in FasterMP, pick
-`%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe` (the page's Copy its path button has it). The game then
-runs without the trainer and your own mods. Do not cheat there.
+`%LOCALAPPDATA%\NeonVI\current\bin\neonvi.exe` (the page's Copy its path button has it). In FasterMP,
+Change game then takes `game_scarlett_master.exe` in your game folder; the page copies that path too. The game then runs without
+the trainer and your own mods. Do not cheat there.
 
 [NOTICE.md](NOTICE.md) lists everything a release contains, with its owner and license.
