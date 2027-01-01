@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 4.0.1
+
+- **The trainer is back**, as a slim card at the right of the screen: cheats, over 300 vehicles, 100 weapons, teleports, weather and time. `F2` opens it. Star what you use most, and nothing happens until you press Enter or A.
+- **Controllers: hold View for settings, tap it twice for the trainer** (Create on PlayStation). View and Menu together no longer open the settings, unless you chose buttons of your own.
+- **F10 changes nothing by accident.** Pick what you want, then press Apply once for all of it. Hold `V` (X, □) to see a change in the game first.
+- **F10 shows what a choice costs your PC**: graphics card, processor and card memory, from none to high. Most of these are estimates, and the menu says which.
+- **A smaller FPS display** in a corner. `F9` goes from the FPS alone to a short list, then off. Choose the corner, the size and what it shows in F10, FPS display.
+- **Streamer mode works in the game now**: viewers of a stream or a recording do not see your menus, the trainer or messages, and you still do. F10, Streaming.
+- **Messages, warnings and trophies share one small card** at the top, one at a time.
+- **Easier on a controller**: the stick moves one way at a time, and LB and RB (L1, R1) jump through long pages and sliders.
+- No new preparation of the game if you come from 4.0.0.
+- **Still missing**: Super Jump, Auto Drive and your own mods.
+- **Tested**: the automated tests of the new menus. **Not tested yet**: this version in a play session, and the trainer's cheats one by one. Please send a report if something is off.
+
 ## 4.0.0
 
 - **A new engine.** Neon VI now runs the game on Tequila's Native engine, with our launcher, menus and fixes on top. On our test PC it draws about twice as many real frames as 3.19.0.

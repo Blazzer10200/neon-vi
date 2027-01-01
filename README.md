@@ -11,7 +11,7 @@
 
 <p align="center">
   The game runs on the Native engine of <b>Tequila, by recompdev</b>.<br>
-  Neon VI adds its launcher, its <code>F10</code> menu, its <code>F9</code> line and fixes on top.
+  Neon VI adds its launcher, its <code>F10</code> menu, its <code>F2</code> trainer and fixes on top.
 </p>
 
 <p align="center">
@@ -36,7 +36,8 @@
 - [First start](#first-start)
 - [Updates](#updates)
 - [Settings](#settings)
-- [The F10 menu and the F9 line](#the-f10-menu-and-the-f9-line)
+- [Menus over the game](#menus-over-the-game)
+- [Streaming](#streaming)
 - [Mouse and keyboard](#mouse-and-keyboard)
 - [Keys](#keys)
 - [Troubleshooting](#troubleshooting)
@@ -49,7 +50,8 @@
 - **One window to start from.** Choose your game folder once, then press Play.
 - **Updates inside the launcher**, with their notes and size.
 - **Settings that fit your PC.** Automatic picks them by your graphics card and learns as you play.
-- **A new `F10` menu and `F9` line** over the game.
+- **Menus over the game**: settings on `F10`, a trainer on `F2`, an FPS display on `F9`.
+- **Streamer mode** that keeps those menus off your stream.
 - **Controller, or mouse and keyboard.** Xbox and PlayStation controllers are supported.
 - **A library** with your save copies, trophies and photos.
 - **Bug reports from the launcher**, with a number to pass on.
@@ -113,17 +115,15 @@ Version 4.0.0 has a new engine. Read this before you update.
 - Saves, trophies and choices such as language, HDR and controls are copied over once. The old ones
   stay where they are.
 - The picture is set up fresh. **Use my old settings** on the Play page brings yours back.
-- **Not in this version:** the trainer, Super Jump and Auto Drive. They come back in an update.
-  Your own mods are not loaded.
-- Keys you changed are not carried over, and holding View no longer opens the menu. See
-  [F10](#f10).
+- **Not in this version:** Super Jump and Auto Drive. Your own mods are not loaded.
+- Keys you changed are not carried over. Set them again in [F10](#f10), Controls.
 - The `shvi` folder that version 3 put in your game folder is not used. You can delete it.
 
 ## Settings
 
 | Tab | What it holds |
 | --- | --- |
-| **General** | Display mode (borderless or windowed), whether reports are sent automatically, **Show FPS at start**, and **Streamer mode**, which hides your Windows name and shortens folder paths on the launcher's pages. |
+| **General** | Display mode (borderless or windowed), whether reports are sent automatically, **Show FPS at start**, and **Streamer mode** ([Streaming](#streaming)). |
 | **Picture** | **Automatic** picks the picture settings for your graphics card and screen before every start; **Sharper** and **Smoother** move one step either way. Change one of them yourself and the picture is yours (**Manual**). Also here: language, resolution, FPS limit, upscaler (DLSS, FSR or XeSS), frame generation, NVIDIA Reflex, HDR, trees, textures, lighting, motion blur, heat haze, yellow tint and field of view. |
 | **Controls** | **Play with**: Automatic, Controller or Mouse and keyboard. **DualSense adaptive triggers**. Keys are changed in the F10 menu. |
 | **Storage** | **Prepare the game again**, for a broken picture or new stutter. **Start from zero** clears the cache, so the next start is like the first. Also logs and reports, and **Export** and **Import** of the game's settings as one file. |
@@ -137,37 +137,62 @@ saves, shader cache and logs, and first copies the saves to `Documents\Neon VI s
 install puts the newest back. Delete those two folders to start over. A portable copy is removed by
 deleting its folder.
 
-## The F10 menu and the F9 line
+## Menus over the game
 
 ### F10
 
 Press `F10` to open Neon VI's menu over the game. First you see the settings you change most, in one
 row: overall look, frame generation, HDR, motion blur, field of view, FPS display and volume. Left
-and right pick one, up and down change it. `Tab` or `Enter` opens all settings.
+and right pick one, `Enter` opens its choices. `Tab` opens all settings.
 
-The tabs are **Picture**, **Smoothness**, **Screen**, **Controls**, **Sound**, **Overlay** (the `F9`
-line and warnings) and **Tools** (skip the intro, screenshot folder, Exit game, credits).
+What you pick waits in orange. **Apply** makes all of it count at once: the button, `Ctrl+Enter`, or
+Menu (Options) on a controller. Closing with something waiting asks once.
+
+The tabs are **Picture**, **Smoothness**, **Screen**, **Controls**, **Sound**, **FPS display**,
+**Streaming** and **Tools** (skip the intro, screenshot folder, Exit game, credits).
 
 | In the menu | Keyboard | Controller |
 | --- | --- | --- |
-| Switch tabs | `Q`, `E` | LB, RB (L1, R1) |
-| Open one setting, with the game in view | `Enter` | A (✕) |
-| Keep it, or put it back | `Enter`, `Esc` | A, B (✕, ○) |
-| Compare with before | hold `V` | hold X (□) |
+| Switch tabs, or jump on a long page | `Q`, `E` | LB, RB (L1, R1) |
+| Open a setting, or turn a switch over | `Enter` | A (✕) |
+| Pick a choice, or go back | `Enter`, `Esc` | A, B (✕, ○) |
+| See it in the game before you pick | hold `V` | hold X (□) |
+| Apply | `Ctrl+Enter` | Menu (Options) |
 | Default | `Del` | X (□) |
 | Find a setting | just type its name | |
 | Back to the one row | `Tab` | Y (△) |
 | Back or close | `Esc` | B (○) |
 
-The mouse works too. Some settings count only after a restart, and the menu says so.
+The mouse works too. Some settings count only after a restart, and the menu says so. The small bars
+show what a choice asks of your graphics card, processor and card memory. Most are estimates.
 
-On a controller, press **View** and **Menu** together (**Create** and **Options** on PlayStation). You
-can choose other buttons in F10 under **Controls**, **Keys and buttons**.
+On a controller, hold **View** (**Create** on PlayStation) for a second. You can choose more buttons in
+F10 under **Controls**, **Keys and buttons**.
+
+### F2
+
+`F2` opens the trainer: cheats, vehicles, weapons, teleports, weather and time. On a controller, tap
+**View** (**Create**) twice. It opens on your favorites: star a row with `F` (Y, △) to put it there.
+`Q` and `E` (LB, RB) turn the page, and `Del` (X, □) turns everything off.
+
+Some rows change your save, such as the criminal profiles and cash. Copy your saves first. The trainer
+is not there on multiplayer servers.
 
 ### F9
 
-`F9` goes through three sizes: nothing, just the FPS, and one line at the top of the screen with
-your FPS, graphics card, processor and card memory.
+`F9` goes from the FPS alone to a short list (real frames, graphics card, processor, card memory), then
+off. F10, **FPS display** has the corner, the size and what the list shows.
+
+## Streaming
+
+Turn on **Streamer mode** in the launcher (Settings, General) or in F10, **Streaming**. Then:
+
+- Viewers do not see Neon VI's menus, the trainer or its messages. You still see the menus.
+- Messages such as warnings and trophies do not come up. F10 can show them to you alone.
+- The FPS display stays on the stream. F10 can hide it from viewers.
+- The launcher's pages hide your Windows name and shorten folder paths.
+
+It does not cover other programs: turn on Do not disturb in Windows for their notifications.
 
 ## Mouse and keyboard
 
@@ -197,8 +222,9 @@ These are the default keys. Change them in the game: `F10`, Controls, Keys and b
 
 | Key | What it does |
 | --- | --- |
-| `F10` | Opens or closes the Neon VI menu. |
-| `F9` | Changes the FPS line. |
+| `F10` | Opens or closes the settings. |
+| `F2` | Opens or closes the trainer. |
+| `F9` | Changes the FPS display. |
 | `F7` | First or third person. On a PlayStation controller: hold Create and click the touchpad. |
 | `Alt+Enter` | Switches between borderless and windowed. |
 | `F11` | Dismisses a warning on screen. |
