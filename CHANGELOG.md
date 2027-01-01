@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 4.0.0
+
+- **A new engine.** Neon VI now runs the game on Tequila's Native engine, with our launcher, menus and fixes on top. On our test PC it draws about twice as many real frames as 3.19.0.
+- **Your saves and settings come with you.** They are copied once; the old ones stay where they are.
+- **The first start takes longer, once.** The launcher prepares your own copy of the game and shows how far it is: about 15 minutes on our PC. You can press Play now before it ends, but the game stutters at first.
+- **Settings that fit your PC.** Automatic picks them by how fast your graphics card is and learns from your sessions. "Use my old settings" on the Play page brings yours back.
+- **F10, all new**: the settings you change most in one row, everything else behind Tab. Type to find a setting, see a change with the game in view, and use the mouse, the keyboard or a controller (View and Menu together open it).
+- **F9, all new**: one clean line at the top of the screen with your fps, graphics card, processor and card memory.
+- **A clear view into the distance**: trees stay real much farther out, and the game's heat haze, which blurred everything far away, is off unless you turn it on (F10, Picture).
+- **You need a card with Resizable BAR**, switched on in the PC's BIOS: RTX 30, RX 6000, Arc or newer. The launcher tells you if yours does not fit.
+- **Not in this version**: the trainer, Super Jump, Auto Drive and your own mods. Keys you changed go back to the usual ones; set them again in F10, Controls.
+- **Tested**: every automated test, and play on an RTX 4070 Ti SUPER with mouse and keyboard.
+- **Not tested yet**: AMD and Intel cards, 8 GB cards, multiplayer and sessions longer than an hour.
+
 ## 3.19.0
 
 - **The mouse camera no longer stutters**: the mouse is now read on its own thread by default (F10, Mouse: Separate mouse reading).
