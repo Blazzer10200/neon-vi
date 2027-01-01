@@ -2,6 +2,20 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 3.19.0
+
+- **The mouse camera no longer stutters**: the mouse is now read on its own thread by default (F10, Mouse: Separate mouse reading).
+- **R reloads again in the Classic PC keys.** Since 3.18.0 it pressed the button that crouches. Ctrl still crouches, and key files we wrote update themselves.
+- **The F10 menu keeps up with the pointer**: a highlighted row appears much sooner.
+- **Less input delay**: pads, keys and the mouse are read right before each game step, and the game waits there instead of with your input already read.
+- **Pad**: a short press is no longer lost in a long frame, and a PlayStation pad is read while it vibrates or lights up.
+- **Fewer crashes and freezes**: after long pauses, when parts of things are already gone, and more room for the game's own jobs while something large loads. Saves and photos wait longer for their memory.
+- **Picture**: shelf goods no longer make the light flicker, shallow water moves at the right speed, rain waits for the clouds, and more lamp shadows are drawn whole.
+- **Sound**: a fix for parts of it playing out of order.
+- No shader rebuild if you come from 3.18.0 or 3.18.1.
+- Tested: every automated test, and short sessions on an RTX 4070 Ti SUPER with mouse and keyboard.
+- **Not tested yet**: AMD cards, 8 GB cards, multiplayer and long sessions with this version.
+
 ## 3.18.1
 
 - **FasterMP starts when the wrong game file is picked.** With `neonvi.exe` saved as the game, its launcher only said "exit code: 1". Neon VI now starts the right game file, and the Multiplayer page shows the setup in three steps, with a button that copies the path of each file.
