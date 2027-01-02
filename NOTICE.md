@@ -12,6 +12,7 @@ the Tequila team.
 | D3D12 Memory Allocator, libdeflate, Opus, RenoDX, faster-startup, VI-Ultrawide | built into the engine | Advanced Micro Devices, Inc. (Memory Allocator), Carlos Lopez Jr. (RenoDX), Zlizz3R (faster-startup), outcome (VI-Ultrawide), and the libdeflate and Opus authors | MIT, and BSD-3-Clause for Opus. Their texts and credits are in `engine\licenses\`. |
 | AMD Anti-Lag 2 SDK | built into the engine | Advanced Micro Devices, Inc. | MIT, its text in `engine\ATTRIBUTION.md`. |
 | mimalloc | built into the engine | Microsoft Corporation and contributors | MIT, its text in `THIRD-PARTY-LICENSES.txt`. |
+| Import from Xbox | `engine\xbox-saves.exe` | Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage), with work by LotteWS, Noamb15, Tequila and Clancy. A modified version, not the official one. | GPL-3.0 with additional terms, in `engine\licenses\Save-Garage-NOTICE.txt`. Its source is in the engine source zip. |
 | MFG Unlocker's method (frame generation above 2x on RTX 40) | built into the engine | Michael Robles, [MFG Unlocker](https://github.com/dashdogy/MFG-Unlocker) | MIT, its text in `THIRD-PARTY-LICENSES.txt`. |
 | Unbounded font | built into the engine | The Unbounded Project Authors | SIL Open Font License 1.1, its text in `THIRD-PARTY-LICENSES.txt`. |
 | NVIDIA DLSS | `engine\dlss\nvngx_dlss.dll`, `nvngx_dlssd.dll` (Ray Reconstruction), `nvngx_dlssg.dll`, and `engine\streamline\nvngx_dlssg.dll` | NVIDIA Corporation | NVIDIA DLSS SDK license, in `engine\streamline\nvngx_dlss.license.txt`. |

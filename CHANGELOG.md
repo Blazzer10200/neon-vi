@@ -2,6 +2,14 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 4.0.2
+
+- **Played on Xbox? Bring your story with you (beta).** Library, Saves, Import saves, My Xbox finds your story saves in the Xbox cloud. Pick the ones you want and press Import.
+- **How it works**: save and quit the game on your Xbox, wait a minute, and sign in to the Xbox app on this PC with the same account. Neon VI never sees your password, and nothing on your Xbox changes.
+- **Your saves on this PC are copied first.** An Xbox save goes into the same slot as on the console. If that slot has a save, the launcher shows which one it replaces, and you can put the copy back.
+- **The Play page shows how far the shaders are** when the game builds or loads them itself, with the time left and Play now when it can.
+- **Tested**: reading the saves of a real Xbox account, importing on a copy of real PC saves, and the automated tests. **Not tested yet**: loading an imported Xbox save in Neon VI, and the new shader display in a real start. Please send a report if something is off.
+
 ## 4.0.1
 
 - **The trainer is back**, as a slim card at the right of the screen: cheats, over 300 vehicles, 100 weapons, teleports, weather and time. `F2` opens it. Star what you use most, and nothing happens until you press Enter or A.

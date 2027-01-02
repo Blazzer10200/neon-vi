@@ -53,7 +53,8 @@
 - **Menus over the game**: settings on `F10`, a trainer on `F2`, an FPS display on `F9`.
 - **Streamer mode** that keeps those menus off your stream.
 - **Controller, or mouse and keyboard.** Xbox and PlayStation controllers are supported.
-- **A library** with your save copies, trophies and photos.
+- **A library** with your save copies, trophies and photos. Played on Xbox? It brings your story saves
+  over from the Xbox cloud (beta).
 - **Bug reports from the launcher**, with a number to pass on.
 
 ## Requirements
@@ -118,6 +119,19 @@ Version 4.0.0 has a new engine. Read this before you update.
 - **Not in this version:** Super Jump and Auto Drive. Your own mods are not loaded.
 - Keys you changed are not carried over. Set them again in [F10](#f10), Controls.
 - The `shvi` folder that version 3 put in your game folder is not used. You can delete it.
+
+### Coming from Xbox
+
+Since 4.0.2 (beta) the launcher can bring your story saves over from an Xbox Series X or S:
+
+1. On the Xbox, save, quit the game and wait a minute, so the save reaches the Xbox cloud.
+2. On this PC, start the game once if you never have, and sign in to the Xbox app with the same account.
+3. In the launcher, open Library, Saves, **Import saves**, **My Xbox** and press **Find my saves**.
+4. Pick your saves and press **Import**. In the game, load them from Load Game.
+
+Each save goes into the slot it has on the console. The launcher says when it replaces a save on this
+PC, and copies yours first. It only reads from Xbox, and never sees your password. Microsoft does not
+support this way officially, so it may stop working.
 
 ## Settings
 
@@ -309,6 +323,8 @@ Neon VI runs on **Tequila** by **recompdev** and Xmarc. Tequila builds on the wo
 among them VK (skuzadev), EngineHook, larp-more-better, LarpSandwich Native (MochaMishu), Darner
 (TrustNo1), Hustler (CoinTosser) and Fidelity (808squigg). Neon VI's own additions include fixes
 from Mandy, PengVIn, Coroq, Suspect and VODKA, and the timing of MFG Unlocker (Michael Robles).
+Import from Xbox: Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage), a modified
+version and not the official one.
 Neon VI is its own project, not an official Tequila release. Send reports about it to us, not to
 them.
 
