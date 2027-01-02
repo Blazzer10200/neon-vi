@@ -2,6 +2,14 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 4.0.3
+
+- **Import from Xbox works right after an update.** In 4.0.2 it could say "A file of Neon VI is missing" until you pressed Play once.
+- **Updates finish putting the engine in place** even if one of its files is in use for a moment while the launcher starts.
+- **The Saves tab lists your story saves by name**, with how far each one is and when it was saved. Before, it showed only the date of the last change.
+- **After an import, the launcher tells you** if a newer save on this PC may open with Continue. Pick the imported one in Load Game.
+- **Tested**: a player brought a story save over from their Xbox with 4.0.2 and loaded it in the game, and the automated tests pass. **Not tested yet**: this version in a play session. Please send a report if something is off.
+
 ## 4.0.2
 
 - **Played on Xbox? Bring your story with you (beta).** Library, Saves, Import saves, My Xbox finds your story saves in the Xbox cloud. Pick the ones you want and press Import.
