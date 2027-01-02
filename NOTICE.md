@@ -14,6 +14,7 @@ the Tequila team.
 | mimalloc | built into the engine | Microsoft Corporation and contributors | MIT, its text in `THIRD-PARTY-LICENSES.txt`. |
 | Import from Xbox | `engine\xbox-saves.exe` | Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage), with work by LotteWS, Noamb15, Tequila and Clancy. A modified version, not the official one. | GPL-3.0 with additional terms, in `engine\licenses\Save-Garage-NOTICE.txt`. Its source is in the engine source zip. |
 | MFG Unlocker's method (frame generation above 2x on RTX 40) | built into the engine | Michael Robles, [MFG Unlocker](https://github.com/dashdogy/MFG-Unlocker) | MIT, its text in `THIRD-PARTY-LICENSES.txt`. |
+| Super Jump and Auto Drive, after Kerosene | built into the engine | ACDevkit and the Kerosene contributors, [Kerosene](https://github.com/ACDevkit/Kerosene) | MIT, its text in `engine\ATTRIBUTION.md`. |
 | Unbounded font | built into the engine | The Unbounded Project Authors | SIL Open Font License 1.1, its text in `THIRD-PARTY-LICENSES.txt`. |
 | NVIDIA DLSS | `engine\dlss\nvngx_dlss.dll`, `nvngx_dlssd.dll` (Ray Reconstruction), `nvngx_dlssg.dll`, and `engine\streamline\nvngx_dlssg.dll` | NVIDIA Corporation | NVIDIA DLSS SDK license, in `engine\streamline\nvngx_dlss.license.txt`. |
 | NVIDIA Streamline and Reflex | `engine\streamline\sl.*.dll` | NVIDIA Corporation | NVIDIA's licenses, their texts in `engine\streamline\`. |

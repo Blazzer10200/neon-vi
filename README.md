@@ -64,6 +64,7 @@
 | **System** | Windows, 64-bit. Before Windows 11 version 24H2, Developer Mode must be turned on. |
 | **Graphics card** | NVIDIA RTX 30, AMD Radeon RX 6000, Intel Arc or newer, with **Resizable BAR** turned on in the PC's BIOS. GTX cards, RTX 20 and Radeon RX 5000 and older cannot run the game. |
 | **Tested** | RTX 4070 Ti SUPER, with mouse and keyboard. AMD cards, Intel cards and 8 GB cards are not tested yet. |
+| **Disk** | About 10 GB free for the first start, on the drive Neon VI is on (Windows' own; for the portable version the one you unzipped it to), also when the game is on another. It grows as you play: the prepared textures may take up to 60 GB. |
 | **Memory** | Tested with 32 GB. Windows' page file must be large enough: the Play page says when it is not, and **Set page file** fixes it. |
 | **Game** | Your own unpacked game folder: `game_scarlett_master.exe` beside its `.rpf` archives, with `data\ttdb\graphics\ttdb_graphics.ttpf` present. Tested with game version 1.0.2.1. |
 | **Controls** | An Xbox or PlayStation controller, or mouse and keyboard. |
@@ -85,14 +86,14 @@ The launcher walks you through three steps:
 
 1. **Find your game folder.** Choose the folder that holds `game_scarlett_master.exe`.
 2. **Check your graphics card.** On an NVIDIA card, choose **Apply fix** (Windows asks for
-   administrator rights). On a PC with two graphics chips, choose **Open graphics settings** and set
-   the game to **High performance**. Its programs are `tequila.exe` and `tequila-native.exe` in
-   `%LOCALAPPDATA%\NeonVI\native\app\native\`. They are there once the first preparation is done.
+   administrator rights). On a PC with two graphics chips there is nothing to set: Neon VI picks the
+   stronger one. Should the game ever run on the weaker one, add `tequila.exe` from
+   `%LOCALAPPDATA%\NeonVI\native\app\native\` to Windows' graphics settings and choose **High performance**.
 3. **Pick a console profile.** Setup marks the one recommended for your card.
 
 Then press **Play**. If your PC cannot run the game, a page says why and what to do.
 
-The first start prepares your own copy of the game once. It took about 15 minutes on our PC, the Play page
+The first start prepares your own copy of the game once. It takes 5 to 30 minutes, by PC; the Play page
 shows how far it is, and the game starts by itself. While it fits the game to your graphics card
 you can press **Play now**, but the game stutters at first. Later starts are short. The preparation
 runs again after a new graphics driver or a game update.
@@ -116,7 +117,7 @@ Version 4.0.0 has a new engine. Read this before you update.
 - Saves, trophies and choices such as language, HDR and controls are copied over once. The old ones
   stay where they are.
 - The picture is set up fresh. **Use my old settings** on the Play page brings yours back.
-- **Not in this version:** Super Jump and Auto Drive. Your own mods are not loaded.
+- Your own mods are not loaded yet.
 - Keys you changed are not carried over. Set them again in [F10](#f10), Controls.
 - The `shvi` folder that version 3 put in your game folder is not used. You can delete it.
 
@@ -242,6 +243,8 @@ These are the default keys. Change them in the game: `F10`, Controls, Keys and b
 | `F7` | First or third person. On a PlayStation controller: hold Create and click the touchpad. |
 | `Alt+Enter` | Switches between borderless and windowed. |
 | `F11` | Dismisses a warning on screen. |
+| `F12` | Takes a screenshot. |
+| `F3` | Turns DLSS 5 on or off, once it is installed. |
 | `F6` | Lets the mouse go, or takes it again. |
 | `F5` | Keeps the on-foot keys while you are in a vehicle. Press it again for the driving keys. |
 | `F8` | Changes how the car camera swings back. |
@@ -314,7 +317,7 @@ Setup installs Neon VI in `%LOCALAPPDATA%\NeonVI`. **Logs**, then **Open folder*
 | `options.ini`, `game-dir.txt` | The launcher's options and the path of your game folder. |
 | `report-id.txt` | A random number that ties your reports together. |
 | `auto-reports.txt` | The times of automatic reports, for their limits. |
-| `%LOCALAPPDATA%\NeonVI Native Save Copies\` | Copies of your saves, outside the install folder: the newest five and the last one of each of the last 14 days you played. Not made by the portable version. |
+| `%LOCALAPPDATA%\NeonVI Native Save Copies\` | Copies of your saves, outside the install folder: the newest five and the last one of each of the last 14 days you played. The portable version keeps them in its own folder, in `NeonVI Native Save Copies`. |
 | `%LOCALAPPDATA%\NeonVI Save Copies\` | The same for the saves of version 3. |
 
 ## Source, license and credits
@@ -335,4 +338,4 @@ release contains, with its owner and license.
 
 Multiplayer is [ZexM](https://getzexm.com) or [FasterMP](https://fastermp.app), launchers of their
 own by other teams. The Multiplayer page takes you to their downloads, and opens ZexM once it is
-installed. No part of either comes with Neon VI. Neither has been tried with version 4.0.0.
+installed. No part of either comes with Neon VI. Neither has been tried with version 4 yet.

@@ -2,6 +2,21 @@
 
 Every release of Neon VI, newest first. The launcher shows the same notes when it offers an update.
 
+## 4.0.4
+
+- **Smoother on NVIDIA cards.** On almost every player's PC the graphics driver went on compiling shaders in the background, all through the game. That took processor time and made it stutter, most on cards with 8 GB. Neon VI now keeps it from that. You change nothing in Windows.
+- **Less card memory while you drive.** Reflections ask for far less at once when a new area loads. With 8 GB or less, the Play page also names other programs that hold much of your card's memory.
+- **3x and 4x frame generation on RTX 40 cards**: until now NVIDIA's software held them at 2x, whatever you picked. That limit is gone.
+- **Super Jump and Auto Drive are back** in the trainer (`F2`): jump up to 40 metres high, or let your car drive to the waypoint, calm, fast or reckless. Steer or brake to take over.
+- **Fewer crashes.** More faults of the game itself are caught, lists that ran full after hours of play are larger, and a lost graphics card ends the game with a message instead of a frozen picture.
+- **Your saves are safer.** When Windows shuts down, a save still being written is waited for, and a save that did not finish is kept aside instead of deleted.
+- **Picture**: far trees no longer vanish for a moment, glass behind slats keeps its light, dots on fences and leaves no longer stand still, and the finest light quality reaches the bottom of ultrawide and 4K pictures.
+- **AMD cards**: two causes of a lost card are fixed, a full card stays faster, and FSR frame generation no longer draws your car twice. We have no AMD card here, so your reports help.
+- **Menus in the game**: the FPS display sits right in the corner on every screen size, `F2` says when something did not work instead of "Done", and `F10` no longer offers what your card cannot do.
+- **The launcher** opens once instead of twice, an update only replaces files that changed, automatic settings fit ultrawide screens, and every error message says what to do next.
+- After the update the game prepares a few of its shaders again, once.
+- **Tested**: the automated tests and scripted drives on our PC (RTX 4070 Ti SUPER). **Not tested yet**: a long play session, 8 GB and AMD cards, 3x and 4x, Super Jump and Auto Drive in the game. Please send a report if something is off.
+
 ## 4.0.3
 
 - **Import from Xbox works right after an update.** In 4.0.2 it could say "A file of Neon VI is missing" until you pressed Play once.

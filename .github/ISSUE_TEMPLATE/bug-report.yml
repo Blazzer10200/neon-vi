@@ -7,7 +7,7 @@ body:
     attributes:
       label: Neon VI version
       description: Shown in the launcher's Updates panel, at the top right.
-      placeholder: 3.11.0
+      placeholder: 4.0.4
     validations:
       required: true
   - type: input
